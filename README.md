@@ -13,7 +13,7 @@ Trabajo de Horizon Software Solutions. Contexto del cliente: `CLAUDE.md`. Reglas
 - **Español e inglés:** botón **ES | EN** arriba a la derecha. Cambia toda la página y se recuerda al volver. Si el cliente usa inglés, el mensaje agrega "Idioma del cliente: inglés" (ADR 0007).
 - **Ubicación en express:** botón opcional "Compartir mi ubicación"; el mensaje trae enlaces de Google Maps y Waze. La ubicación no se guarda en ningún lado (ADR 0008).
 
-Recorrido del código, archivo por archivo, para explicarlo en clase: `docs/GUIA-DEL-CODIGO.md`.
+Guía fácil del código, para explicarlo en clase: `docs/GUIA-DEL-CODIGO.md`.
 
 ## Cambiar precios, platillos o descripciones
 
@@ -157,7 +157,7 @@ kairos-menu/
 │   ├── __tests__/            Pruebas de la app completa (flujo e idiomas)
 │   └── test/                 Menú de prueba para las pruebas
 └── docs/
-    ├── GUIA-DEL-CODIGO.md    Recorrido del código para estudiantes
+    ├── GUIA-DEL-CODIGO.md    Guía fácil del código
     ├── adr/                  Decisiones técnicas
     ├── proyecto-final/       Entregables del curso, uno por semana
     ├── superpowers/          Spec y plan aprobados
