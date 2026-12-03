@@ -3,7 +3,7 @@
 Fecha: 2026-10-22 · Estado: propuesta (falta el OK de Jose y crear el repositorio)
 
 ## Contexto
-El spec dejaba el hosting abierto (Netlify o Cloudflare Pages). El encargo de Horizon propone GitHub Pages con GitHub Actions, salvo que se acuerde otro hosting.
+El spec dejaba el hosting abierto (Netlify o Cloudflare Pages). Se propone GitHub Pages con GitHub Actions, salvo que se acuerde otro hosting.
 
 ## Decisión
 GitHub Pages con el workflow oficial de Vite y las actions fijadas por SHA. Un trabajo `check` corre pruebas, tipos y build en cada push y pull request; `deploy` publica solo desde `main`. La ruta base sale de `actions/configure-pages`, así que sirve igual en `usuario.github.io/<repo>/` o en un dominio propio.

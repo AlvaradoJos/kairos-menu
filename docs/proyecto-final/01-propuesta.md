@@ -6,7 +6,7 @@ Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 1 (2026-11-07)
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
-> **Nota de transparencia.** Antes de empezar el curso ya existía una primera versión del sitio (spec y plan del 2026-10-22, ver `docs/superpowers/`). Este documento formaliza la propuesta y fija el alcance contra el que se evalúa; el alcance de la versión 1 coincide con lo que el código ya hace o con lo que se completa en las semanas 3 y 4.
+> **Nota de transparencia.** Antes de empezar el curso ya existía una primera versión del sitio, del 2026-10-22. Este documento formaliza la propuesta y fija el alcance contra el que se evalúa; el alcance de la versión 1 coincide con lo que el código ya hace o con lo que se completa en las semanas 3 y 4.
 
 ---
 

@@ -1,8 +1,5 @@
 node_modules
 dist
-.superpowers
-.taste-skill
-.impeccable
 .lighthouse
 
 # Variables de entorno y secretos

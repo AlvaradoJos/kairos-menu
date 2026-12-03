@@ -1,6 +1,6 @@
-# Kairos Foods: cliente de Horizon
+# Kairos Foods: menú digital
 
-Este repo es trabajo de Horizon Software Solutions para **Kairos Foods**. Las reglas generales (skills, conectores, confirmaciones) están en `~/.claude/CLAUDE.md`; aquí va solo el contexto del cliente.
+Este repo es el menú digital de Kairos Foods; aquí va el contexto del negocio.
 
 ## El negocio
 - Soda tradicional costarricense que también vende street food. Dos públicos en el mismo menú:
@@ -26,13 +26,13 @@ Ubicación y zona de reparto · horario · cómo recibe pedidos hoy (WhatsApp, l
 
 ## Cómo trabajar este cliente
 - Todo es **mobile-first**: la gente ve el menú y pide desde el celular.
-- Diseño: `impeccable` (dirección y pulido), `design-taste-frontend` (que no se vea genérico), `frontend-ui-engineering` (accesible, rápido), `emil-design-eng` (detalles y animaciones). Conserva la identidad negro / rojo / amarillo, pero con contraste legible: en el menú impreso el texto sobre el humo cuesta leerlo.
+- Diseño: pulido, que no se vea genérico, accesible y rápido, con cuidado en los detalles y las animaciones. Conserva la identidad negro / rojo / amarillo, pero con contraste legible: en el menú impreso el texto sobre el humo cuesta leerlo.
 - Contenido para redes: plantillas en Orshot o Canva con su marca. Textos en voz tica. Todo queda en Metricool **para revisión**; nada se publica sin aprobación del cliente.
 - Imágenes: no uses fotos de stock ni imágenes generadas que parezcan los platos reales de Kairos. Si no hay fotos, usa marcadores claros y pídele las fotos a Jose.
-- Archivos imprimibles (menú, volantes, cotizaciones): skills `pdf` y `xlsx`.
+- Archivos imprimibles (menú, volantes, cotizaciones): generarlos en PDF o Excel según el caso.
 
 ## Proyecto: sitio web
-- Base aprobada: `docs/superpowers/specs/2026-10-22-menu-digital-design.md` (spec) y `docs/superpowers/plans/2026-10-22-menu-digital.md` (plan). Si chocan, gana el spec.
+- Base aprobada: el código actual del repositorio y `menu.json`.
 - Fuente del menú: `menu.json`. Instrucciones de trabajo y paradas de aprobación: `../kairos-foods/PROMPT-sitio-web.md`.
 - Stack: Vite + React + TypeScript, sitio estático. Pruebas con Vitest. Comandos: `npm run dev`, `npm test`, `npm run typecheck`, `npm run build`.
 - Publicar: GitHub Pages con GitHub Actions (`.github/workflows/deploy.yml`). Cómo cambiar precios y publicar: `README.md`. Decisiones: `docs/adr/`. Lista de lanzamiento y cómo volver atrás: `docs/lanzamiento.md`.

@@ -26,9 +26,9 @@ Integrantes: **A** = [PENDIENTE], **B** = [PENDIENTE], **C** = [PENDIENTE]. Si s
 | 2 | Objetivo y alcance | A | 1,5 min | Objetivo general y específicos. Qué incluye la v1 y **qué quedó afuera y por qué** (pagos, cuentas, panel, historial: todo exige servidor). |
 | 3 | Demo en vivo | B | 4 min | Ver el recorrido de abajo. |
 | 4 | Arquitectura y decisiones | C | 2 min | Diagrama de `02-prefactibilidad.md` §7. `menu.json` como única fuente de precios; lógica en `features/` y componentes que solo muestran; sitio estático, sin datos personales en un servidor. ADR 1, 2, 4 y 6. |
-| 5 | Pruebas y calidad | C | 2,5 min | Correr `npm test` en vivo (141 pruebas). Matriz requisito → prueba, mutaciones (13 de 14 detectadas, 1 equivalente) y un defecto contado de punta a punta: D-01 (emojis) o D-05 (prueba intermitente). |
+| 5 | Pruebas y calidad | C | 2,5 min | Correr `npm test` en vivo (182 pruebas). Matriz requisito → prueba, mutaciones (13 de 14 detectadas, 1 equivalente) y un defecto contado de punta a punta: D-01 (emojis) o D-05 (prueba intermitente). |
 | 6 | Despliegue y estado | B | 1 min | GitHub Actions no publica si algo falla; la variable `PUBLICAR`; el número por variable de entorno. Mostrar la corrida en verde. [PENDIENTE: URL publicada, si se publica antes de la defensa] |
-| 7 | Limitaciones, mejoras y uso de IA | A | 2 min | `05-informe-final.md`: limitaciones y mejoras. `05-uso-responsable-ia.md`: qué hizo la IA y qué revisó el equipo. |
+| 7 | Limitaciones y mejoras | A | 2 min | `05-informe-final.md`: limitaciones y mejoras. |
 | — | Preguntas | Todos | El resto | Cualquiera debe poder explicar cualquier parte. |
 
 ## Recorrido de la demo (bloque 3)
@@ -54,6 +54,5 @@ Si algo falla en vivo: decirlo con calma, pasar a la computadora de respaldo o a
 | ¿Cómo se cambia un precio? | C | `README.md` → "Cambiar precios"; HU-07 |
 | ¿Cómo saben que el total del mensaje es correcto? | C | Prueba "mensaje completo exacto, total igual al del carrito" (`flujo.test.tsx`) |
 | ¿Qué pasa con los datos del cliente? | B | `02-prefactibilidad.md` §8: no salen del celular salvo en el mensaje que él envía |
-| ¿Qué hizo la IA y qué hicieron ustedes? | Todos | `05-uso-responsable-ia.md` |
 | ¿Qué defecto les costó más? | C | D-01 (`04-pruebas.md` §4) |
 | ¿Por qué cambió el alcance con la ubicación? | A | Control de cambios, `02-prefactibilidad.md` §9.2 |
