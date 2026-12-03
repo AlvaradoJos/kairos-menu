@@ -4,9 +4,6 @@ KAIROS (**Kairos Foods**, "Kairos Food's" en el menú impreso) es una soda costa
 
 Este repo es la página web del menú digital: los clientes ven el menú, arman su pedido y lo envían por WhatsApp. El contexto del cliente está en `CLAUDE.md`.
 
-- Especificación: `docs/superpowers/specs/2026-10-22-menu-digital-design.md`
-- Plan: `docs/superpowers/plans/2026-10-22-menu-digital.md`
-
 ## Comandos
 
 ```bash

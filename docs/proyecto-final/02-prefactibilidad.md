@@ -131,7 +131,7 @@ sequenceDiagram
 | T11 | Revisión de código | 4 | Todos (en pares) | T10 |
 | T12 | Datos pendientes del negocio en `menu.json` y `config.ts` | 2–5 | Coordinación | Respuestas del negocio |
 | T13 | Despliegue con número de pruebas (con OK) | 5 | Repositorio y despliegue | T5, decisión del repo |
-| T14 | Manual de instalación, informe final, guion de defensa, uso de IA | 5 | Documentación + todos | T13 |
+| T14 | Manual de instalación, informe final, guion de defensa | 5 | Documentación + todos | T13 |
 | T15 | Ensayo de la defensa | 5 | Todos | T14 |
 
 ### 3.2 Disponibilidad del equipo
@@ -147,7 +147,6 @@ sequenceDiagram
 - Editor: [PENDIENTE: editor que usa el equipo, por ejemplo VS Code].
 - Git y GitHub (repositorio `kairos-menu`, pull requests, Actions y Pages).
 - Navegador con herramientas de desarrollo (Chrome) y un celular real para probar el enlace de WhatsApp.
-- Herramientas de IA usadas: se documentan en la semana 5.
 
 ### 3.4 Dependencias
 
@@ -399,8 +398,6 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 - [ADR 3: Precios con punto de miles, ortografía del menú impreso y mensaje sin emojis](../adr/0003-precios-y-ortografia.md)
 - [ADR 4: Publicar en GitHub Pages con GitHub Actions](../adr/0004-github-pages-con-actions.md) (propuesta)
 - [ADR 5: Todo servido desde el propio sitio, con CSP](../adr/0005-seguridad-y-rendimiento.md)
-- Especificación aprobada: [`docs/superpowers/specs/2026-10-22-menu-digital-design.md`](../superpowers/specs/2026-10-22-menu-digital-design.md)
-- Plan de implementación: [`docs/superpowers/plans/2026-10-22-menu-digital.md`](../superpowers/plans/2026-10-22-menu-digital.md)
 
 ### 10.2 Fuentes
 

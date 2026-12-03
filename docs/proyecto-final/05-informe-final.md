@@ -58,7 +58,3 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 3. Avisar si la hora de recogida queda fuera del horario (D-04) y un tope de cantidad (D-03).
 4. Marcar platillos agotados, lo que ya exige un servidor pequeño.
 5. Dominio propio y medir cuántos pedidos llegan por el sitio.
-
-## Uso de IA
-
-Se usó Claude Code como asistente en el diseño, el código, las pruebas y la documentación; el detalle de herramientas, partes y revisión del equipo está en `05-uso-responsable-ia.md`.
