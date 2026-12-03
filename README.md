@@ -12,6 +12,7 @@ Contexto del negocio: `CLAUDE.md`. Reglas para quien programe: `AGENTS.md`.
 - Pedido por WhatsApp: el formulario valida los datos y abre `api.whatsapp.com/send` con el mensaje completo, sin emojis y siempre en español.
 - Español e inglés: botón ES | EN arriba a la derecha. Cambia toda la página y se recuerda al volver. Si el cliente usa inglés, el mensaje agrega "Idioma del cliente: inglés" (ADR 0007).
 - Ubicación en express: botón opcional "Compartir mi ubicación"; el mensaje trae enlaces de Google Maps y Waze. La ubicación no se guarda en ningún lado (ADR 0008).
+- Pie de página: horario, redes y enlace a la ubicación del local en Google Maps.
 
 Guía fácil del código, para explicarlo en clase: `docs/GUIA-DEL-CODIGO.md`.
 

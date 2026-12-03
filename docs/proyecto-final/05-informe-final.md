@@ -19,7 +19,7 @@ Un menú digital para el celular de **Kairos Foods**, una soda costarricense que
 | Número de pruebas por variable de entorno (A12) | Sí | Hecho |
 | Ubicación opcional por GPS en express (A13) | Cambio de alcance | Hecho; [PENDIENTE: aprobación] |
 
-Los 16 requisitos funcionales están implementados y 15 tienen pruebas automáticas. RF-14 (horario, dirección y redes en el pie) y RF-15 (costo de envío) funcionan, pero esperan los datos del negocio; RF-14 se prueba cuando existan. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
+Los 16 requisitos funcionales están implementados y 15 tienen pruebas automáticas. RF-14 (horario, dirección y redes en el pie) ya muestra el horario, el enlace a Maps y las redes; falta la dirección escrita. RF-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
 
 ## Arquitectura
 
@@ -27,7 +27,7 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 
 ## Pruebas
 
-- **141 pruebas automáticas en 15 archivos**, todas pasan: unitarias (precios, carrito, guardado, validación, totales, mensaje, número, ubicación), de integración (componentes con el menú real) y funcionales (el recorrido completo de un cliente sobre la app, con accesibilidad básica).
+- **182 pruebas automáticas en 20 archivos** (actualizado el 2026-12-03), todas pasan: unitarias (precios, carrito, guardado, validación, totales, mensaje, número, ubicación), de integración (componentes con el menú real) y funcionales (el recorrido completo de un cliente sobre la app, con accesibilidad básica).
 - `npm run typecheck` y `npm run build` sin errores; `npm audit`: 0 vulnerabilidades.
 - **Matriz requisito → prueba:** todo requisito imprescindible tiene al menos una prueba que pasa (`04-pruebas.md` §2).
 - **Calidad de las pruebas:** de 14 mutaciones a propósito del código, 13 las detecta alguna prueba; la otra es equivalente (no cambia el comportamiento).
@@ -41,13 +41,13 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 | D-02 Número real del negocio en el historial de git | Media | Mitigado; [PENDIENTE: decidir antes de hacer público el repo] |
 | D-05 Prueba del flujo completo fallaba por tiempo | Media | Corregido |
 | D-03 Cantidad sin tope | Baja | Abierto (decisión del negocio) |
-| D-04 Hora de recogida fuera de horario | Baja | Diferido (no se conoce el horario) |
+| D-04 Hora de recogida fuera de horario | Baja | Diferido (ya se conoce el horario; falta avisar si la hora queda afuera) |
 
 ## Limitaciones conocidas
 
 - El costo de envío no se calcula: el mensaje dice "por confirmar" y el negocio lo da por WhatsApp, ahora con la ubicación del cliente si la comparte.
 - No hay fotos de los platillos: el negocio no las ha enviado y no se usan fotos de stock.
-- Faltan datos del negocio: horario, dirección, redes, precio de La Rascacielos y la lista de adicionales de desayuno.
+- Faltan datos del negocio: dirección escrita, precio de La Rascacielos y la lista de adicionales de desayuno.
 - GitHub Pages gratis exige repositorio público; hoy es privado (ADR 4).
 - El sitio no sabe si el pedido se envió de verdad: WhatsApp es de un tercero, por eso pregunta "¿Ya enviaste tu pedido?".
 
