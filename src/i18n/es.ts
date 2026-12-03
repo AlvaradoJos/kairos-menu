@@ -107,6 +107,7 @@ export const es = {
   },
   footer: {
     hours: (hours: string) => `Horario: ${hours}`,
+    map: 'Ver en Google Maps',
   },
 };
 

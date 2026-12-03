@@ -11,11 +11,19 @@ interface Props {
 
 /** Datos del negocio que ya están confirmados, más el nombre. */
 export function Footer({ config }: Props) {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const hours = lang === 'en' && config.hoursEn ? config.hoursEn : config.hours;
   return (
     <footer className="footer">
-      {config.hours && <p>{t.footer.hours(config.hours)}</p>}
+      {hours && <p>{t.footer.hours(hours)}</p>}
       {config.address && <p>{config.address}</p>}
+      {config.mapsUrl && (
+        <p>
+          <a href={config.mapsUrl} target="_blank" rel="noopener noreferrer">
+            {t.footer.map}
+          </a>
+        </p>
+      )}
       {config.socials.length > 0 && (
         <p>
           {config.socials.map((social, i) => (
