@@ -108,5 +108,6 @@ export const en: Dictionary = {
   },
   footer: {
     hours: (hours) => `Hours: ${hours}`,
+    map: 'View on Google Maps',
   },
 };
