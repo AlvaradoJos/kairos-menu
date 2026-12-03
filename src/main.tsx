@@ -19,3 +19,6 @@ createRoot(document.getElementById('root')!).render(
     </LanguageProvider>
   </StrictMode>,
 );
+
+
+// Es la primera parte que se ejecuta del código, carga las fuentes y estilos
