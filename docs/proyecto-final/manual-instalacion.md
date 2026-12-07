@@ -1,7 +1,7 @@
 # Manual de instalación, configuración y uso
 
 Proyecto de Ingeniería del Software II · Prof. Erick Chaves
-Menú digital y pedidos por WhatsApp de Kairos Foods · Versión del documento: 2 (2026-12-03: se agrega el uso para el cliente y el negocio, los datos de prueba y las limitaciones conocidas)
+Menú digital y pedidos por WhatsApp de Kairos Foods · Versión del documento: 3 (2026-12-07: se agrega el pie de página y se aclara lo de las fotos)
 
 Este manual sirve para que cualquier persona corra el proyecto en su computadora, corra las pruebas y vea el sitio como quedaría publicado. No hace falta cuenta en ningún servicio: el sitio es estático y no tiene servidor ni base de datos.
 
@@ -120,6 +120,7 @@ Recorrido completo del sitio, con las capturas de `docs/proyecto-final/capturas/
 7. Envío por WhatsApp. Al tocar "Enviar por WhatsApp" se abre WhatsApp con el mensaje ya armado: platillos, opciones, total y los datos del pedido.
 8. "¿Ya enviaste tu pedido?" (captura 08). Al volver al sitio, se pregunta esto antes de vaciar el carrito, porque el sitio no tiene forma de saber si el mensaje se mandó de verdad.
 9. Cambio de idioma. El botón ES/EN de arriba cambia toda la interfaz y el menú. El mensaje que llega al negocio siempre se arma en español, para que el negocio no tenga que leer en otro idioma.
+10. Pie de página. Al final del sitio el cliente ve el horario de atención, las redes sociales del negocio y el enlace "Ver en Google Maps" (en inglés, "View on Google Maps").
 
 ## 9. Uso para el negocio
 
@@ -145,7 +146,7 @@ Estos son los mismos datos que usan las pruebas automáticas (`04-pruebas.md`, s
 - El cliente tiene que tocar "Enviar" en WhatsApp para que el pedido salga de verdad. El sitio abre WhatsApp con el mensaje listo, pero no puede mandarlo por su cuenta.
 - El sitio no sabe si el pedido se envió. Por eso pregunta "¿Ya enviaste tu pedido?" antes de vaciar el carrito.
 - Compartir la ubicación necesita HTTPS y que el cliente dé el permiso. Si alguna de las dos falta, el sitio avisa y deja seguir con la dirección escrita.
-- No hay fotos de los platillos, porque el negocio todavía no las ha entregado. No se usan fotos de stock ni generadas.
+- No hay fotos de los platillos, porque el negocio no tiene fotos propias de sus platillos. No se usan fotos de stock ni generadas.
 - El costo de envío se acuerda por el chat de WhatsApp; el sitio no lo calcula.
 - No hay pagos en línea, cuentas de cliente, panel de administración ni seguimiento del estado del pedido. El método de pago que el cliente elige es solo una preferencia que viaja en el mensaje; el cobro se hace al entregar o recoger.
 
