@@ -19,7 +19,7 @@ Un menú digital para el celular de **Kairos Foods**, una soda costarricense que
 | Número de pruebas por variable de entorno (A12) | Sí | Hecho |
 | Ubicación opcional por GPS en express (A13) | Cambio de alcance | Hecho; aprobado por el equipo y por el negocio |
 
-Los 16 requisitos funcionales están implementados y 15 tienen pruebas automáticas. RT-14 (horario, dirección y redes en el pie) ya muestra el horario, el enlace a Maps y las redes; falta la dirección escrita. RT-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
+Los requisitos del informe de investigación son los oficiales (13 funcionales y 5 no funcionales); los RT y RNT son el detalle técnico de cómo el repo los implementa. Los 18 requisitos técnicos (RT-01 a RT-18) y los 6 no funcionales técnicos (RNT-01 a RNT-06) están implementados; 16 de los RT y los 6 RNT tienen prueba automática verificada en `04-pruebas.md` §2, y RT-17 y RT-18 se verificaron en sus archivos de prueba. La equivalencia completa entre los requisitos del informe y los técnicos está en `02-prefactibilidad.md` §5. RT-14 (horario, dirección y redes en el pie) ya muestra el horario, el enlace a Maps y las redes; falta la dirección escrita. RT-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
 
 ## Arquitectura
 

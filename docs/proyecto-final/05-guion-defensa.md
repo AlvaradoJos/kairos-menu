@@ -31,6 +31,8 @@ Integrantes: **A** = Isaac, **B** = José, **C** = Sebastián, **D** = Víctor. 
 | 7 | Limitaciones y mejoras | A | 2 min | `05-informe-final.md`: limitaciones y mejoras. |
 | — | Preguntas | Todos | El resto | Cualquiera debe poder explicar cualquier parte. |
 
+Los requisitos del informe de investigación (RF/RNF) son los oficiales; los RT y RNT que se mencionan en el bloque 5 son el detalle técnico de cómo el repo los implementa (`02-prefactibilidad.md` §5).
+
 ## Recorrido de la demo (bloque 3)
 
 Datos sintéticos, iguales a los de las pruebas: nombre "Ana", dirección "Barrio X, 200 m sur de la iglesia".

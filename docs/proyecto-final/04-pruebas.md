@@ -63,6 +63,29 @@ Solo datos sintéticos: nombre "Ana", dirección "Barrio X, 200 m sur de la igle
 
 ## 2. Matriz requisito → prueba
 
+Los requisitos del informe de investigación son los oficiales; los RT y RNT son el detalle técnico del repo que los implementa (equivalencias completas en `02-prefactibilidad.md` §5).
+
+| Requisito del informe | RT / RNT que lo cubre | Estado |
+|---|---|---|
+| RF-01 Menú por categorías | RT-01, RT-02 | Pasa |
+| RF-02 Carrito | RT-04, RT-05, RT-06, RT-07 | Pasa |
+| RF-03 Notas por producto | RT-03, RT-07 | Pasa |
+| RF-04 Tipo de pedido | RT-08 | Pasa |
+| RF-05 Dirección para Express | RT-08 | Pasa |
+| RF-06 Ubicación exacta en Express | RT-16 | Pasa |
+| RF-07 Resumen del pedido | RT-07, RT-09 | Pasa |
+| RF-08 Datos adicionales del pedido | RT-08 | Pasa |
+| RF-09 Pedido por WhatsApp | RT-09, RT-12, RT-13 | Pasa |
+| RF-10 Español e inglés | RT-17 | Pasa |
+| RF-11 Información del local | RT-14 | Pasa |
+| RF-12 Hora para recoger | RT-18 | Pasa |
+| RF-13 Opciones del platillo | RT-03 | Pasa |
+| RNF-01 Facilidad de uso en celular | RNT-01, RNT-02 | Pasa |
+| RNF-02 Menú actualizable | RNT-04 | Pasa |
+| RNF-03 Acceso desde el navegador | Decisión de arquitectura, ADR 1 | No aplica (no es una prueba de código) |
+| RNF-04 Sin costos adicionales de mensajería | Decisión de arquitectura, ADR 1 | No aplica (no es una prueba de código) |
+| RNF-05 Privacidad de la ubicación | RT-16 | Pasa |
+
 Los nombres de las pruebas son los que imprime `npx vitest run --reporter=verbose`. Abreviaturas: `cart` = `features/cart/__tests__/cart.test.ts`, `flujo` = `src/__tests__/flujo.test.tsx`, y así con cada archivo.
 
 | Req. | HU | Prioridad | Pruebas | Resultado |
@@ -80,7 +103,7 @@ Los nombres de las pruebas son los que imprime `npx vitest run --reporter=verbos
 | RT-11 "¿Ya enviaste tu pedido?" | HU-06 | D | `OrderView`: "No, volver" no vacía; foco y Escape · `flujo`: "Sí, vaciar carrito" vacía y cierra | Pasa |
 | RT-12 Sin número no se envía | HU-04 | I | `OrderView`: botón desactivado · `flujo`: sin número se arma el pedido pero no se envía | Pasa |
 | RT-13 Número por variable de entorno | HU-08 | I | `number`: 7 casos (vacío, espacios, formato, límites 10–15, letras) · `flujo`: usa el número de `VITE_WHATSAPP_NUMBER` | Pasa |
-| RT-14 Pie con horario, dirección y redes | — | O | **Sin prueba automática.** El negocio no ha dado los datos; se prueba cuando existan. | No probado |
+| RT-14 Pie con horario, dirección y redes | — | O | `Footer`: 4 casos (enlace a Google Maps con href y rel correctos; no muestra el enlace sin `mapsUrl`; muestra el horario y las redes en español; en inglés muestra el horario en inglés y cae en español si falta) | Pasa |
 | RT-15 Envío sumado al total | HU-05 | O | `totals`: deliveryFeeFor (con y sin tipo), orderTotal · `message`: línea de envío · `OrderView`: suma el envío | Pasa |
 | RT-16 Ubicación opcional en express | HU-09 | D | `location`: 5 casos (enlace con 6 decimales, punto del GPS, permiso negado, GPS no disponible, navegador sin GPS) · `message`: línea `Ubicación:` solo en express · `OrderView`: botón solo en express, adjunta el enlace, quitar la ubicación, sin permiso avisa y deja enviar | Pasa |
 | RNT-01 360–390 px sin scroll horizontal | — | I | Manual automatizada (§3.3): `scrollWidth <= innerWidth` a 390 px | Pasa |
