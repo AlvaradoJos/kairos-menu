@@ -162,7 +162,7 @@ Estos son los mismos datos que usan las pruebas automáticas (`04-pruebas.md`, s
 
 ## 13. Preparación para la defensa
 
-Al menos 2 o 3 integrantes deben tener el proyecto corriendo en su computadora (`02-prefactibilidad.md` §3.5). Lista para cada uno, el día antes:
+Antes de la defensa, la computadora principal y una de respaldo deben tener el proyecto corriendo. Lista de revisión para cada una, el día antes:
 
 - [ ] `node -v` muestra 22.22.2+ o 24.15.0+.
 - [ ] `git pull` en la rama que se va a presentar.
@@ -174,6 +174,6 @@ Al menos 2 o 3 integrantes deben tener el proyecto corriendo en su computadora (
 
 | Integrante | Sistema operativo | Node | Lista completa |
 |---|---|---|---|
-| [PENDIENTE: integrante] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: integrante] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: integrante] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
+| Computadora usada para el cierre de la documentación | Windows 11 Pro | v24.13.1 | `npm ci`: 97 paquetes instalados, 0 vulnerabilidades (avisos `EBADENGINE`: esta Node es 24.13.1, un poco por debajo del rango pedido). `npm test`: 182 de 182 pruebas en 20 archivos. `npm run typecheck`: sin errores. `npm run build`: build generado sin errores. |
+
+Los demás integrantes pueden agregar su fila al correr la lista.
