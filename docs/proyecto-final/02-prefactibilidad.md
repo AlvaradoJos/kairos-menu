@@ -174,6 +174,59 @@ El equipo abrió cada fuente y confirmó los datos el lunes 30 de noviembre de 2
 
 ## 5. Requisitos funcionales priorizados
 
+### Requisitos del informe de investigación
+
+Estos son los requisitos oficiales del informe de investigación. Los RT y RNT de más abajo son el detalle técnico de cómo el repo los implementa.
+
+RF-01 Menú por categorías. La página muestra los productos agrupados por categoría, cada uno con su nombre, descripción y precio.
+RF-02 Carrito. El cliente puede agregar productos y cambiar las cantidades.
+RF-03 Notas por producto. El cliente puede escribir indicaciones o notas para los productos del carrito.
+RF-04 Tipo de pedido. El cliente elige si el pedido es Express (a domicilio) o para recoger en el local.
+RF-05 Dirección para Express. Si elige Express, el cliente escribe su dirección y una referencia para ubicar la casa.
+RF-06 Ubicación exacta en pedidos Express. El pedido incluye la ubicación exacta del cliente, enviada como enlaces de Google Maps y Waze dentro del mensaje. Si el celular no comparte la ubicación, el cliente puede escribir la dirección a mano. La ubicación solo se comparte con su permiso. Este requerimiento lo pidió el dueño de la soda.
+RF-07 Resumen del pedido. La página presenta un resumen con los productos, cantidades, notas, total y los datos del tipo de pedido.
+RF-08 Datos adicionales del pedido. El resumen incluye obligatoriamente el nombre del cliente y el método de pago elegido. Elegir el método de pago no significa que el sistema procese pagos en línea.
+RF-09 Pedido por WhatsApp. Al terminar, el pedido se arma como un mensaje listo para enviar al WhatsApp de la soda. El cliente lo envía él mismo.
+RF-10 Español e inglés. El menú y el pedido están disponibles en los dos idiomas.
+RF-11 Información del local. La página muestra el horario y la ubicación de la soda.
+RF-12 Hora para recoger. Si el cliente elige recoger en el local, indica la hora en que pasará por su pedido.
+RF-13 Opciones del platillo. Cuando un platillo tiene tamaños, opciones o adicionales, el cliente los elige antes de agregarlo al carrito y el precio se actualiza según lo elegido.
+
+RNF-01 Facilidad de uso en celular. La página debe poder usarse con comodidad desde un teléfono.
+RNF-02 Menú actualizable. Los productos y precios cambian, así que debe acordarse con el negocio cómo mantener el menú al día.
+RNF-03 Acceso desde el navegador. Se usa desde el navegador del celular, sin instalar ninguna aplicación.
+RNF-04 Sin costos adicionales de mensajería. El envío de pedidos por WhatsApp no debe generar cobros para el negocio.
+RNF-05 Privacidad de la ubicación. La ubicación solo se comparte si el cliente da su permiso.
+
+Prioridades del informe: imprescindible RF-01, 02, 04, 05, 06, 07, 08, 09, 13 y RNF-01, 03, 04, 05. Deseable RF-03, 10, 12 y RNF-02. Opcional RF-11.
+
+RNF-03 y RNF-04 del informe son decisiones de arquitectura (sitio estático y pedido por un enlace de WhatsApp) y no funcionalidades con pantalla propia: [ADR 1: Sitio estático con pedidos por WhatsApp](../adr/0001-sitio-estatico-con-pedidos-por-whatsapp.md) explica por qué el sitio no necesita instalarse (RNF-03) y por qué el enlace de WhatsApp no genera costo por conversación al negocio (RNF-04); el detalle de esa segunda razón también está en `01-propuesta.md` §4.2.
+
+**Equivalencias** (requisito del informe → requisitos técnicos del repo que lo implementan)
+
+| Requisito del informe | Requisitos técnicos (RT / RNT) |
+|---|---|
+| RF-01 | RT-01, RT-02 |
+| RF-02 | RT-04, RT-05, RT-06, RT-07 |
+| RF-03 | RT-03, RT-07 |
+| RF-04 | RT-08 |
+| RF-05 | RT-08 |
+| RF-06 | RT-16 |
+| RF-07 | RT-07, RT-09 |
+| RF-08 | RT-08 |
+| RF-09 | RT-09, RT-12, RT-13 |
+| RF-10 | RT-17 |
+| RF-11 | RT-14 |
+| RF-12 | RT-18 |
+| RF-13 | RT-03 |
+| RNF-01 | RNT-01, RNT-02 |
+| RNF-02 | RNT-04 |
+| RNF-03 | Decisión de arquitectura, ADR 1 |
+| RNF-04 | Decisión de arquitectura, ADR 1, `01-propuesta.md` §4.2 |
+| RNF-05 | RT-16 |
+
+### Requisitos técnicos del repo
+
 Prioridad: **I** = imprescindible, **D** = deseable, **O** = opcional.
 
 | ID | Requisito | Prioridad | Alcance (01) | Estado |
@@ -194,6 +247,8 @@ Prioridad: **I** = imprescindible, **D** = deseable, **O** = opcional.
 | RT-14 | Mostrar horario, dirección y redes en el pie de página cuando estén definidos. | O | — | Hecho (sin datos aún) |
 | RT-15 | Sumar el costo de envío al total cuando esté definido. | O | — | Hecho (sin dato aún) |
 | RT-16 | En pedidos express, permitir compartir la ubicación del GPS (opcional) y agregar un enlace de Google Maps al mensaje; si no hay permiso o GPS, avisar y dejar enviar igual. | D | A13 | Hecho (cambio de alcance 2026-11-18) |
+| RT-17 | Textos del menú y del pedido en español e inglés. El mensaje de WhatsApp se envía siempre en español por diseño, para que quien atiende lo lea igual; si el cliente usa inglés, se agrega la línea "Idioma del cliente: inglés". | D | A14 | Hecho |
+| RT-18 | Hora para recoger en pedidos para recoger. Campo opcional; solo aparece en el mensaje si el pedido es para recoger y el cliente la llenó. | D | A6 | Hecho |
 
 **Requisitos no funcionales**
 
