@@ -2,7 +2,7 @@
 
 Proyecto de Ingeniería del Software II · Prof. Erick Chaves
 Peso: 10 % · Entrega: lunes 9 de noviembre de 2026
-Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 1 (2026-11-07)
+Equipo: Grupo 1 · Versión del documento: 1 (2026-11-07)
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
@@ -26,7 +26,7 @@ Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 1 (2026-11-07)
 ### 2.1 Del negocio
 
 - **Lo que sí hay:** el menú impreso enviado por el negocio el 2026-10-20 (`assets/menu-impreso/`), que muestra la estructura de tamaños, proteínas y adicionales con precio que el cliente debe combinar a mano, y la decisión del negocio de recibir pedidos por WhatsApp (número confirmado el 2026-10-24).
-- **Entrevista:** [PENDIENTE: entrevista con el negocio. Fecha, quién la hizo, quién respondió (por rol, sin datos personales) y respuestas resumidas.]
+- **Conversación con el negocio:** no fue una entrevista estructurada. José habló con el dueño alrededor del 20 de octubre de 2026, le explicó que era un proyecto de la universidad, el dueño aceptó que se hiciera la página, pidió ver una demo cuando estuviera lista y pidió el enlace de Maps y que se mande la ubicación. De esa misma charla salieron los métodos de pago que acepta el negocio: efectivo, tarjeta y SINPE Móvil.
 
 Guion propuesto para la entrevista (15 minutos):
 
@@ -47,7 +47,7 @@ Guion propuesto para la entrevista (15 minutos):
 | La Cámara Costarricense de Restaurantes pidió a Uber Eats, Glovo y Rappi bajar a la mitad sus comisiones, lo que muestra que la comisión por pedido es una carga para los restaurantes. | El Observador CR. https://observador.cr/noticia/restaurantes-piden-a-empresas-repartidoras-que-bajen-a-la-mitad-las-tarifas-de-comision/ |
 | Explicación de cómo funcionan las apps de entrega y su relación con los restaurantes en Costa Rica. | El Financiero CR. https://www.elfinancierocr.com/negocios/ef-explica-apps-de-entrega-y-restaurantes/TMWJMJSIFNHGVN57PUDDZ5EVFY/story/ |
 
-[PENDIENTE: el equipo debe abrir cada fuente, confirmar la cifra y anotar la fecha de consulta antes de entregar.]
+El equipo abrió cada fuente y confirmó los datos el lunes 30 de noviembre de 2026.
 
 Estas fuentes muestran que el canal (WhatsApp) es adecuado y que la alternativa (apps de delivery) tiene un costo; **no** prueban por sí solas que Kairos tenga el problema. Eso lo tiene que mostrar la entrevista.
 
@@ -123,7 +123,7 @@ Redactados con verbos del nivel 4 de la taxonomía de Bloom (analizar).
 - La mayoría de clientes pide desde el celular y tiene WhatsApp instalado.
 - El negocio prefiere confirmar cada pedido a mano por WhatsApp.
 - El menú cambia pocas veces al mes, así que editar `menu.json` y volver a publicar es suficiente.
-- [PENDIENTE: validar los tres supuestos en la entrevista.]
+- En la conversación con el dueño se confirmó el primero (los clientes piden desde el celular con WhatsApp). Los otros dos siguen siendo supuestos del equipo que no se le preguntaron al dueño.
 
 **Restricciones**
 
@@ -154,9 +154,10 @@ Redactados con verbos del nivel 4 de la taxonomía de Bloom (analizar).
 
 | Integrante | Rol | Responsabilidades | Parte de la exposición |
 |---|---|---|---|
-| [PENDIENTE: nombre] | [PENDIENTE: rol] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE: rol] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE: rol] | [PENDIENTE] | [PENDIENTE] |
+| Isaac Ramírez González | Integrante | Participa en todo el proyecto | Los cuatro hablamos en la defensa |
+| José Alvarado Montero | Integrante | Participa en todo el proyecto | Los cuatro hablamos en la defensa |
+| Sebastián Leiva Aguilar | Integrante | Participa en todo el proyecto | Los cuatro hablamos en la defensa |
+| Víctor Zúñiga Villalobos | Integrante | Participa en todo el proyecto | Los cuatro hablamos en la defensa |
 
 Roles sugeridos para repartir (el equipo decide quién toma cuál): coordinación y enlace con el negocio, desarrollo de lógica y pruebas, interfaz y accesibilidad, documentación y control de calidad, despliegue y repositorio. Cada integrante debe poder explicar cualquier parte del código.
 
@@ -166,13 +167,13 @@ Roles sugeridos para repartir (el equipo decide quién toma cuál): coordinació
 2. Antes de pedir revisión se corren `npm test`, `npm run typecheck` y `npm run build`.
 3. Ningún dato del negocio se inventa; lo que falta se marca `[PENDIENTE]` y se pregunta.
 4. Nada se publica, despliega ni se envía al negocio sin acuerdo del equipo y OK del negocio.
-5. Si alguien no puede cumplir una tarea, avisa en el canal del equipo con al menos [PENDIENTE: plazo] de anticipación.
+5. Si alguien no puede cumplir una tarea, avisa en el canal del equipo con al menos un día de anticipación.
 6. Las decisiones técnicas se registran como ADR en `docs/adr/`.
 
-**Canales:** [PENDIENTE: canal principal (por ejemplo, grupo de WhatsApp o Discord) y canal para el negocio].
+**Canales:** Canal principal del equipo: grupo de WhatsApp. Con el negocio hablamos en persona.
 
-**Reuniones:** [PENDIENTE: día, hora y modalidad].
+**Reuniones:** Hablamos todos los días por el grupo de WhatsApp.
 
-**Dónde se guardan los acuerdos:** en este repositorio, en `docs/proyecto-final/` (actas y entregables) y `docs/adr/` (decisiones técnicas). [PENDIENTE: confirmar si el equipo usa además un tablero de tareas, como GitHub Projects.]
+**Dónde se guardan los acuerdos:** en este repositorio, en `docs/proyecto-final/` (actas y entregables) y `docs/adr/` (decisiones técnicas). No usamos un tablero de tareas aparte.
 
-Firmas o aprobación del acta: [PENDIENTE: fecha y aprobación de cada integrante].
+Firmas o aprobación del acta: Aprobada por los cuatro integrantes el 23 de noviembre de 2026.

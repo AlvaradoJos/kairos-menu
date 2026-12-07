@@ -1,6 +1,6 @@
 # Semana 5 · Informe final ejecutivo
 
-Proyecto de Ingeniería del Software II · Prof. Erick Chaves · Equipo: [PENDIENTE: nombre del equipo] · 2026-11-18
+Proyecto de Ingeniería del Software II · Prof. Erick Chaves · Equipo: Grupo 1 · 2026-11-18
 
 ## Qué se construyó
 
@@ -15,9 +15,9 @@ Un menú digital para el celular de **Kairos Foods**, una soda costarricense que
 | Formulario con validación y mensaje de WhatsApp (A6–A7) | Sí | Hecho |
 | Avisos de precios por confirmar y "¿Ya enviaste tu pedido?" (A8–A9) | Sí | Hecho |
 | Accesibilidad básica a 390 px (A10) | Sí | Hecho |
-| Revisión automática y publicación en GitHub Pages (A11) | Sí | Configurado; [PENDIENTE: publicado] |
+| Revisión automática y publicación en GitHub Pages (A11) | Sí | Publicado en https://alvaradojos.github.io/kairos-menu/ |
 | Número de pruebas por variable de entorno (A12) | Sí | Hecho |
-| Ubicación opcional por GPS en express (A13) | Cambio de alcance | Hecho; [PENDIENTE: aprobación] |
+| Ubicación opcional por GPS en express (A13) | Cambio de alcance | Hecho; aprobado por el equipo y por el negocio |
 
 Los 16 requisitos funcionales están implementados y 15 tienen pruebas automáticas. RF-14 (horario, dirección y redes en el pie) ya muestra el horario, el enlace a Maps y las redes; falta la dirección escrita. RF-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
 
@@ -37,8 +37,8 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 
 | ID | Prioridad | Estado |
 |---|---|---|
-| D-01 Emojis del cliente llegaban como "�" (por `wa.me`) | Alta | Corregido; [PENDIENTE: confirmar en celular real] |
-| D-02 Número real del negocio en el historial de git | Media | Mitigado; [PENDIENTE: decidir antes de hacer público el repo] |
+| D-01 Emojis del cliente llegaban como "�" (por `wa.me`) | Alta | Corregido; confirmado en celular real |
+| D-02 Número real del negocio en el historial de git | Media | Mitigado; el equipo decidió no reescribir el historial |
 | D-05 Prueba del flujo completo fallaba por tiempo | Media | Corregido |
 | D-03 Cantidad sin tope | Baja | Abierto (decisión del negocio) |
 | D-04 Hora de recogida fuera de horario | Baja | Diferido (ya se conoce el horario; falta avisar si la hora queda afuera) |
@@ -50,6 +50,14 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 - Faltan datos del negocio: dirección escrita, precio de La Rascacielos y la lista de adicionales de desayuno.
 - GitHub Pages gratis exige repositorio público; hoy es privado (ADR 4).
 - El sitio no sabe si el pedido se envió de verdad: WhatsApp es de un tercero, por eso pregunta "¿Ya enviaste tu pedido?".
+
+## Integrantes y contribuciones
+
+Isaac Ramírez González, José Alvarado Montero, Sebastián Leiva Aguilar y Víctor Zúñiga Villalobos. Los cuatro participamos en todo el proyecto: la propuesta y la prefactibilidad, el diseño, el código, las pruebas, la revisión de los cambios de los demás y la documentación. Por eso cada uno puede explicar cualquier parte, y en la defensa hablamos los cuatro.
+
+## Plan B para la demostración
+
+Si falla internet o WhatsApp durante la defensa, mostramos el sitio corriendo en una computadora del equipo con `npm run preview` y las capturas de `docs/proyecto-final/capturas/`. La demostración principal se puede hacer sin enviar el mensaje: se arma el pedido completo y se revisa el texto que se generaría. Las pruebas (`npm test`) corren sin internet.
 
 ## Mejoras futuras
 

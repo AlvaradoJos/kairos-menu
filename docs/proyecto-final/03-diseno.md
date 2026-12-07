@@ -1,8 +1,8 @@
 # Semana 3 · Diseño y desarrollo (MVP)
 
 Proyecto de Ingeniería del Software II · Prof. Erick Chaves
-Peso: [PENDIENTE: peso] · Entrega: [PENDIENTE: fecha]
-Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 1 (2026-11-07)
+Peso: 25 % · Entrega: lunes 23 de noviembre de 2026
+Equipo: Grupo 1 · Versión del documento: 1 (2026-11-07)
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
@@ -295,12 +295,12 @@ Verificación después de los cambios: `npm test` 116 pruebas en 13 archivos, to
 
 | Fecha | Tarea | Responsable | Evidencia |
 |---|---|---|---|
-| 2026-10-22 | Spec, plan y MVP completo (menú, carrito, formulario, mensaje, accesibilidad, CSP, workflow) | [PENDIENTE: integrante(s)] | Commits `d6fdf4e` a `b638bb2`; `docs/lanzamiento.md` |
-| 2026-10-24 | Número de WhatsApp del negocio confirmado | [PENDIENTE] | Commit `1840854` |
-| 2026-11-07 | Propuesta (01) y prefactibilidad (02) | [PENDIENTE] | `docs/proyecto-final/` |
-| 2026-11-07 | T5: número por variable de entorno | [PENDIENTE] | Sección 7, ADR 6 |
-| 2026-11-07 | T6: verificación del flujo de punta a punta | [PENDIENTE] | Sección 1 |
-| 2026-11-07 | T7, T8: diseño, capturas, README y `.env.example` | [PENDIENTE] | Este documento, `README.md` |
+| 2026-10-22 | Spec, plan y MVP completo (menú, carrito, formulario, mensaje, accesibilidad, CSP, workflow) | Todo el equipo | Commits `d6fdf4e` a `b638bb2`; `docs/lanzamiento.md` |
+| 2026-10-24 | Número de WhatsApp del negocio confirmado | Todo el equipo | Commit `1840854` |
+| 2026-11-07 | Propuesta (01) y prefactibilidad (02) | Todo el equipo | `docs/proyecto-final/` |
+| 2026-11-07 | T5: número por variable de entorno | Todo el equipo | Sección 7, ADR 6 |
+| 2026-11-07 | T6: verificación del flujo de punta a punta | Todo el equipo | Sección 1 |
+| 2026-11-07 | T7, T8: diseño, capturas, README y `.env.example` | Todo el equipo | Este documento, `README.md` |
 
 ### 8.2 Decisiones técnicas
 
@@ -319,8 +319,8 @@ Verificación después de los cambios: `npm test` 116 pruebas en 13 archivos, to
 
 | Fecha | Cambio | Estado |
 |---|---|---|
-| 2026-11-07 | Agregar RF-13 (número por variable de entorno y número de pruebas para la demo) | Implementado; [PENDIENTE: aprobación del equipo según el control de cambios de `02-prefactibilidad.md`] |
-| 2026-11-18 | Agregar A13 / RF-16 / HU-09 (ubicación opcional por GPS en express) | Implementado en `d4f9aac` con pruebas; [PENDIENTE: aprobación del equipo y del negocio] |
+| 2026-11-07 | Agregar RF-13 (número por variable de entorno y número de pruebas para la demo) | Implementado y aprobado por el equipo, según el control de cambios de `02-prefactibilidad.md` |
+| 2026-11-18 | Agregar A13 / RF-16 / HU-09 (ubicación opcional por GPS en express) | Implementado en `d4f9aac` con pruebas; aprobado por el equipo y por el negocio |
 | 2026-11-22 | Agregar A14: español e inglés (ADR 7). Ubicación con Waze, error de tiempo agotado y aviso sin HTTPS (ADR 8) | Implementado en la rama `semana-3` con pruebas; aprobado por Jose el 2026-11-22 |
 
 No hubo otros cambios de alcance respecto a `01-propuesta.md`.

@@ -1,8 +1,8 @@
 # Semana 4 · Pruebas y calidad
 
 Proyecto de Ingeniería del Software II · Prof. Erick Chaves
-Peso: [PENDIENTE: peso] · Entrega: [PENDIENTE: fecha]
-Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 2 (2026-11-18: se agrega la ubicación opcional, RF-16, y el defecto D-05)
+Peso: 20 % · Entrega: lunes 7 de diciembre de 2026
+Equipo: Grupo 1 · Versión del documento: 2 (2026-11-18: se agrega la ubicación opcional, RF-16, y el defecto D-05)
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
@@ -55,11 +55,11 @@ Solo datos sintéticos: nombre "Ana", dirección "Barrio X, 200 m sur de la igle
 
 | Actividad | Responsable |
 |---|---|
-| Pruebas unitarias e integración | [PENDIENTE: integrante] |
-| Pruebas funcionales y de accesibilidad | [PENDIENTE: integrante] |
-| Prueba manual en celular real | [PENDIENTE: integrante] |
-| Registro de defectos y regresión | [PENDIENTE: integrante] |
-| Revisión de código en pares | [PENDIENTE: integrantes] |
+| Pruebas unitarias e integración | Todo el equipo |
+| Pruebas funcionales y de accesibilidad | Todo el equipo |
+| Prueba manual en celular real | Todo el equipo |
+| Registro de defectos y regresión | Todo el equipo |
+| Revisión de código en pares | Todo el equipo |
 
 ## 2. Matriz requisito → prueba
 
@@ -85,10 +85,10 @@ Los nombres de las pruebas son los que imprime `npx vitest run --reporter=verbos
 | RF-16 Ubicación opcional en express | HU-09 | D | `location`: 5 casos (enlace con 6 decimales, punto del GPS, permiso negado, GPS no disponible, navegador sin GPS) · `message`: línea `Ubicación:` solo en express · `OrderView`: botón solo en express, adjunta el enlace, quitar la ubicación, sin permiso avisa y deja enviar | Pasa |
 | RNF-01 360–390 px sin scroll horizontal | — | I | Manual automatizada (§3.3): `scrollWidth <= innerWidth` a 390 px | Pasa |
 | RNF-02 Accesibilidad básica | — | I | `flujo`: 3 pruebas de accesibilidad · `ItemSheet` y `OrderView`: foco dentro, Escape, foco devuelto · `SectionNav`: respeta menos movimiento | Pasa |
-| RNF-03 Lighthouse ≥ 90 | — | D | Medido el 2026-10-22: 96 / 100 / 100 / 100. [PENDIENTE: volver a medir sobre la versión candidata] | Pasa (medición anterior) |
+| RNF-03 Lighthouse ≥ 90 | — | D | Medido el 2026-12-07 con Lighthouse 13.7.0 en modo móvil, tres corridas iguales, sobre la versión final compilada y servida de forma local: 100 / 100 / 100 / 100. Medición anterior (2026-10-22): 96 / 100 / 100 / 100. | Pasa |
 | RNF-04 Precios solo en `menu.json` | HU-07 | I | `menu`: nombres y precios salen tal cual de `menu.json` | Pasa |
 | RNF-05 Sin recursos de terceros, CSP | — | D | Manual: `dist/index.html` trae la `Content-Security-Policy` con `default-src 'self'` | Pasa |
-| RNF-06 No publica si fallan las revisiones | HU-07 | I | Configuración del workflow: `deploy` necesita `check`. [PENDIENTE: ver una corrida en GitHub Actions] | Configurado |
+| RNF-06 No publica si fallan las revisiones | HU-07 | I | Configuración del workflow: `deploy` necesita `check`. Corrida verificada el 2026-12-03 sobre `main`: https://github.com/AlvaradoJos/kairos-menu/actions/runs/47224033482 | Pasa |
 
 **Cobertura de criterios de aceptación:** todos los criterios de HU-01 a HU-09 tienen al menos una prueba, salvo "tocar una categoría baja hasta esa sección" (HU-01), que se comprobó a mano en el navegador porque jsdom no hace scroll.
 
@@ -165,7 +165,7 @@ found 0 vulnerabilities
 
 ### 3.3 Prueba de sistema en navegador
 
-Corrida el 2026-11-07, antes de la ubicación. [PENDIENTE: repetirla sobre la versión candidata, incluyendo "Compartir mi ubicación" con permiso concedido y negado.]
+Corrida el 2026-11-07, antes de la ubicación. Después se probó la ubicación desde un celular en el sitio publicado, con permiso concedido y con permiso negado, y las dos funcionaron bien.
 
 Build de producción con `VITE_WHATSAPP_NUMBER=50600000000`, Chrome sin interfaz, 390 × 844 px, `window.open` interceptado para no abrir WhatsApp. Se agregaron Bacon & Chesse (pechuga, papas fritas, nota `extra salsa 🌶️`) y 2 tacos, y se llenó el formulario para express con SINPE Móvil.
 
@@ -207,9 +207,9 @@ Prioridad: **Alta** = el cliente o el negocio reciben información incorrecta; *
 
 | ID | Prioridad | Defecto | Pasos para reproducir | Esperado | Obtenido | Estado |
 |---|---|---|---|---|---|---|
-| **D-01** | Alta | Los emojis que el cliente escribe (en notas, nombre, dirección o comentario) llegan a WhatsApp como "�". | 1. Agregar cualquier platillo. 2. En la nota escribir `extra salsa 🌶️`. 3. Llenar el formulario y tocar "Enviar por WhatsApp". 4. Ver el texto en WhatsApp. (Comprobado sin enviar nada: `curl -I "https://wa.me/50600000000?text=Hola%20%F0%9F%8D%94"` devuelve `Location: …text=Hola+%EF%BF%BD…`.) | El emoji llega igual. | La redirección de `wa.me` cambia el emoji por U+FFFD "�". La ñ y el ₡ sí llegan bien. | **Corregido** (el enlace usa `api.whatsapp.com/send`, que conserva el emoji). Regresión: 4 pruebas en `message`, 1 en `OrderView`, 1 en `flujo` y el navegador (§3.3). [PENDIENTE: confirmar en un celular real con el número de pruebas] |
-| **D-02** | Media | El número real del negocio quedó en el historial de git. | `git log -p --all -- src/config.ts` y buscar los commits `1840854` (rama de trabajo) y `547d116` (ya está en `main` en GitHub, del 2026-10-24). | El número no está en el repo. | Ya no está en el código ni en el build (semana 3), pero sí en esos dos commits; `547d116` ya está en GitHub, en el repo privado. | **Mitigado.** [PENDIENTE: decidir si se reescribe el historial antes de hacer público el repo] |
-| **D-03** | Baja | La cantidad no tiene tope: se puede pedir, por ejemplo, 250 alitas tocando "+". | 1. Abrir Alitas. 2. Tocar "Sumar uno" muchas veces. 3. Agregar. | Un tope razonable o una confirmación. | Se agrega cualquier cantidad. | **Abierto.** El spec no fija un tope. [PENDIENTE: preguntar al negocio si quiere uno] |
+| **D-01** | Alta | Los emojis que el cliente escribe (en notas, nombre, dirección o comentario) llegan a WhatsApp como "�". | 1. Agregar cualquier platillo. 2. En la nota escribir `extra salsa 🌶️`. 3. Llenar el formulario y tocar "Enviar por WhatsApp". 4. Ver el texto en WhatsApp. (Comprobado sin enviar nada: `curl -I "https://wa.me/50600000000?text=Hola%20%F0%9F%8D%94"` devuelve `Location: …text=Hola+%EF%BF%BD…`.) | El emoji llega igual. | La redirección de `wa.me` cambia el emoji por U+FFFD "�". La ñ y el ₡ sí llegan bien. | **Corregido** (el enlace usa `api.whatsapp.com/send`, que conserva el emoji). Regresión: 4 pruebas en `message`, 1 en `OrderView`, 1 en `flujo` y el navegador (§3.3). Confirmado en un celular real con el número de pruebas. |
+| **D-02** | Media | El número real del negocio quedó en el historial de git. | `git log -p --all -- src/config.ts` y buscar los commits `1840854` (rama de trabajo) y `547d116` (ya está en `main` en GitHub, del 2026-10-24). | El número no está en el repo. | Ya no está en el código ni en el build (semana 3), pero sí en esos dos commits; `547d116` ya está en GitHub, en el repo privado. | **Mitigado.** El equipo decidió no reescribir el historial y dejarlo así. |
+| **D-03** | Baja | La cantidad no tiene tope: se puede pedir, por ejemplo, 250 alitas tocando "+". | 1. Abrir Alitas. 2. Tocar "Sumar uno" muchas veces. 3. Agregar. | Un tope razonable o una confirmación. | Se agrega cualquier cantidad. | **Abierto.** El spec no fija un tope. Se deja como mejora futura, por decisión del equipo. |
 | **D-05** | Media | La prueba del flujo completo falla de forma intermitente por tiempo. | Correr `npx vitest run` varias veces seguidas en Windows. | Las 141 pruebas pasan siempre. | En 4 de 5 corridas, "menú → opciones → carrito → formulario → WhatsApp → vaciar" pasa el límite de 5 s de Vitest (tarda ~4 s sola y más con la suite en paralelo); a veces arrastra a la prueba siguiente. La app funciona bien: el problema es el límite de la prueba. | **Corregido:** el grupo "Flujo completo" tiene un límite de 20 s, con comentario. Regresión: 6 corridas seguidas, 141 de 141. |
 | **D-04** | Baja | La hora de recogida acepta cualquier hora, por ejemplo 03:00. | 1. Elegir "Para recoger". 2. Poner 03:00 en "Hora a la que pasas". 3. Enviar. | Avisar si está fuera del horario. | Se envía sin aviso. | **Diferido.** No se conoce el horario del negocio. |
 
@@ -219,7 +219,7 @@ Prioridad: **Alta** = el cliente o el negocio reciben información incorrecta; *
 
 ## 5. Revisión de código
 
-Revisión completa de `src/` (1.355 líneas) con la skill `code-review-and-quality`, en cinco ejes. [PENDIENTE: revisión en pares por al menos un integrante, según `README.md` → "Revisión por pares".]
+Revisión completa de `src/` (1.355 líneas) con la skill `code-review-and-quality`, en cinco ejes. La revisión en pares la hizo todo el equipo, según `README.md` → "Revisión por pares".
 
 | Eje | Resultado |
 |---|---|

@@ -200,7 +200,7 @@ Configuración sugerida en GitHub: *Settings → Branches → Add branch ruleset
 El repo `kairos-menu` es privado. Para darle acceso al profesor:
 
 1. *Settings → Collaborators → Add people*.
-2. Escribir su correo institucional: [PENDIENTE: correo del profe]. Si ese correo no tiene cuenta de GitHub, le llega una invitación para crearla.
+2. Escribir su correo institucional: erick.chaves2@ulatina.net. Si ese correo no tiene cuenta de GitHub, le llega una invitación para crearla.
 3. Rol: Read (puede ver código, issues y pull requests sin cambiar nada).
 4. El profesor acepta la invitación desde el correo o desde https://github.com/notifications.
 

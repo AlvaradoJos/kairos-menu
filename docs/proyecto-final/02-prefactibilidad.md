@@ -1,8 +1,8 @@
 # Semana 2 · Prefactibilidad y planificación
 
 Proyecto de Ingeniería del Software II · Prof. Erick Chaves
-Peso: 15 % · Entrega: [PENDIENTE: fecha]
-Equipo: [PENDIENTE: nombre del equipo] · Versión del documento: 1 (2026-11-07)
+Peso: 15 % · Entrega: lunes 16 de noviembre de 2026
+Equipo: Grupo 1 · Versión del documento: 1 (2026-11-07)
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
@@ -38,9 +38,10 @@ Este documento parte de la propuesta (`01-propuesta.md`). Los códigos A1…A12 
 
 | Integrante | HTML/CSS | JavaScript/TypeScript | React | Pruebas | Git/GitHub |
 |---|---|---|---|---|---|
-| [PENDIENTE: nombre] | [PENDIENTE: nivel] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] |
+| Isaac Ramírez González | Básico | Básico | Básico | Básico | Básico |
+| José Alvarado Montero | Básico | Básico | Básico | Básico | Básico |
+| Sebastián Leiva Aguilar | Básico | Básico | Básico | Básico | Básico |
+| Víctor Zúñiga Villalobos | Básico | Básico | Básico | Básico | Básico |
 
 Escala sugerida: 0 = nunca lo ha usado, 1 = lo ha usado en clase, 2 = lo ha usado en un proyecto, 3 = lo domina.
 
@@ -86,7 +87,7 @@ sequenceDiagram
     N->>C: Confirma pedido, envío y pago
 ```
 
-**Proceso actual del negocio:** [PENDIENTE: resultado de la entrevista. Cómo llegan hoy los pedidos y cuánto tardan en confirmarse.]
+**Proceso actual del negocio:** Hoy los pedidos le llegan al negocio por su número de WhatsApp, y el negocio tarda aproximadamente 15 minutos en contestar. La página busca facilitar ese proceso: el cliente arma el pedido completo y lo envía por ese mismo canal.
 
 ### 2.3 Acceso desde el celular
 
@@ -107,10 +108,10 @@ sequenceDiagram
 
 - El cliente necesita conexión a internet y WhatsApp instalado (o WhatsApp Web en computadora).
 - El pedido no queda confirmado al enviarlo: el negocio lo confirma por WhatsApp.
-- El pago se acuerda por WhatsApp (efectivo, SINPE Móvil o tarjeta). [PENDIENTE: métodos de pago que acepta el negocio.]
-- El costo de envío se confirma por WhatsApp mientras no se conozca la tarifa. [PENDIENTE: zona y costo de envío.]
+- Según la conversación con el dueño, el negocio acepta efectivo, tarjeta y SINPE Móvil.
+- El costo de envío lo acuerdan el cliente y el negocio por WhatsApp al confirmar el pedido.
 
-**Conclusión operativa:** factible, siempre que el negocio acepte confirmar cada pedido a mano por WhatsApp. [PENDIENTE: confirmar en la entrevista.]
+**Conclusión operativa:** factible, siempre que el negocio acepte confirmar cada pedido a mano por WhatsApp.
 
 ## 3. Tiempo y recursos
 
@@ -138,36 +139,24 @@ sequenceDiagram
 
 | Integrante | Horas por semana | Días y horas disponibles |
 |---|---|---|
-| [PENDIENTE: nombre] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE] | [PENDIENTE] |
-| [PENDIENTE: nombre] | [PENDIENTE] | [PENDIENTE] |
+| Los cuatro integrantes | 4 | Se coordina todos los días por el grupo de WhatsApp |
 
 ### 3.3 Herramientas
 
-- Editor: [PENDIENTE: editor que usa el equipo, por ejemplo VS Code].
+- Editor: el que prefiera cada integrante (por ejemplo VS Code).
 - Git y GitHub (repositorio `kairos-menu`, pull requests, Actions y Pages).
 - Navegador con herramientas de desarrollo (Chrome) y un celular real para probar el enlace de WhatsApp.
 
 ### 3.4 Dependencias
 
 - **Negocio:** datos pendientes, entrevista y permiso para el número de pruebas y para hacer público el repo.
-- **Número de WhatsApp de pruebas:** [PENDIENTE: número de pruebas; no usar el del negocio].
-- **Decisión del repo:** público (Pages gratis), plan pago u otro hosting. [PENDIENTE: decisión].
-- **Profesor:** acceso al repo. [PENDIENTE: correo institucional del profe].
+- **Número de WhatsApp de pruebas:** un número de pruebas distinto al del negocio, que se guarda solo en el archivo `.env` de cada computadora y no en el repositorio.
+- **Decisión del repo:** repositorio público, porque GitHub Pages es gratis.
+- **Profesor:** acceso al repo. Correo institucional: erick.chaves2@ulatina.net.
 
-### 3.5 Plan para que el proyecto corra en 2 o 3 computadoras el día de la defensa
+### 3.5 Respaldo para la defensa
 
-1. **Semana 2:** cada integrante sigue el `README.md` en su computadora (clonar, `npm ci`, `npm test`, `npm run dev`) y anota en una tabla su sistema operativo, versión de Node, si funcionó y qué problema tuvo.
-2. **Semana 3:** con esos problemas se corrige el README; el manual de instalación final sale en la semana 5.
-3. **Semana 4:** se eligen 3 computadoras para la defensa: [PENDIENTE: integrantes]. En cada una se corre `npm test` y `npm run build`, y se prueba `npm run preview`.
-4. **Semana 5, dos días antes de la defensa:** ensayo completo en las 3 computadoras, sin internet de por medio salvo para abrir WhatsApp.
-5. **Respaldo:** el sitio publicado en GitHub Pages (si ya hay OK) y una copia de `dist/` en una memoria USB para `npm run preview`.
-
-| Integrante | Sistema operativo | Node | ¿Corre? | Problemas |
-|---|---|---|---|---|
-| [PENDIENTE] | | | | |
-| [PENDIENTE] | | | | |
-| [PENDIENTE] | | | | |
+Si falla internet durante la defensa, usamos el sitio corriendo en una computadora del equipo con `npm run preview`, y como respaldo una copia de `dist/` en una memoria USB. Antes de la defensa corremos la lista de revisión del manual (sección 13) en la computadora principal y en una de respaldo.
 
 ## 4. Soluciones similares
 
@@ -181,7 +170,7 @@ sequenceDiagram
 
 **Aporte de Kairos:** un menú digital a la medida, sin costo mensual ni comisión, que envía el pedido completo y con el total calculado por el canal que el negocio ya usa, y que el negocio puede cambiar editando un solo archivo.
 
-[PENDIENTE: el equipo debe abrir cada fuente, confirmar los datos (sobre todo precios y comisiones, que cambian) y anotar la fecha de consulta.]
+El equipo abrió cada fuente y confirmó los datos el lunes 30 de noviembre de 2026.
 
 ## 5. Requisitos funcionales priorizados
 
@@ -357,7 +346,7 @@ Componentes en el código: `Header`, `SectionNav`, `MenuSectionView` + `ItemCard
 
 Además: la CSP solo permite recursos del propio sitio (ADR 5), los enlaces externos usan `noopener` y el sitio se sirve por HTTPS en GitHub Pages.
 
-Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al Tratamiento de sus Datos Personales (Costa Rica). Como el sitio no recolecta ni almacena datos personales en un servidor, no forma una base de datos de clientes. [PENDIENTE: el equipo debe confirmar esta lectura con la ley o con el profesor.]
+Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al Tratamiento de sus Datos Personales (Costa Rica). Como el sitio no recolecta ni almacena datos personales en un servidor, no forma una base de datos de clientes.
 
 ## 9. Cronograma y control de cambios
 
@@ -366,10 +355,10 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 | Semana | Entrega | Tareas | Responsable (rol) | Integrante |
 |---|---|---|---|---|
 | 1 | Lunes 9 nov 2026 | T1, T2 | Coordinación / todos | [PENDIENTE] |
-| 2 | [PENDIENTE: fecha] | T1, T3, T4, T12 | Documentación / todos | [PENDIENTE] |
-| 3 | [PENDIENTE: fecha] | T5, T6, T7, T8, T12 | Repositorio, Programación, Interfaz | [PENDIENTE] |
-| 4 | [PENDIENTE: fecha] | T9, T10, T11, T12 | Calidad, Programación, todos | [PENDIENTE] |
-| 5 | [PENDIENTE: fecha] | T13, T14, T15 | Repositorio, Documentación, todos | [PENDIENTE] |
+| 2 | Lunes 16 de noviembre de 2026 | T1, T3, T4, T12 | Documentación / todos | Todo el equipo |
+| 3 | Lunes 23 de noviembre de 2026 | T5, T6, T7, T8, T12 | Repositorio, Programación, Interfaz | Todo el equipo |
+| 4 | Lunes 7 de diciembre de 2026 | T9, T10, T11, T12 | Calidad, Programación, todos | Todo el equipo |
+| 5 | Lunes 7 de diciembre de 2026 | T13, T14, T15 | Repositorio, Documentación, todos | Todo el equipo |
 
 ### 9.2 Estrategia de control de cambios
 
@@ -385,9 +374,9 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 | 2026-10-22 | El menú vive en `menu.json` y no en `menu.ts` | Reglas del cliente: un solo lugar para los precios | Equipo de desarrollo (ADR 2) | — |
 | 2026-10-22 | Mensaje de WhatsApp sin emojis | `wa.me` los mostraba como "�" | Negocio (ADR 3) | — |
 | 2026-10-22 | GitHub Pages en vez de Netlify o Cloudflare Pages | Gratis y sin cuentas fuera de GitHub | Propuesta (ADR 4) | — |
-| 2026-11-07 | Número de WhatsApp en variable de entorno y número de pruebas para la demo | Proteger el número real y no molestar al negocio | [PENDIENTE: aprobación del equipo] | Commit `fbd6a6d` |
-| 2026-11-07 | El enlace usa `api.whatsapp.com/send` en vez de `wa.me` (se aparta del spec, que decía `wa.me`) | Defecto D-01: `wa.me` cambia los emojis por "�" | [PENDIENTE: aprobación del equipo] | Semana 4 |
-| 2026-11-18 | Agregar A13 / RF-16 / HU-09: ubicación opcional por GPS en pedidos express (spec actualizado) | Que el negocio encuentre la casa y calcule el envío; no cambia la regla de dirección obligatoria | [PENDIENTE: aprobación del equipo y del negocio] | Commit `d4f9aac` |
+| 2026-11-07 | Número de WhatsApp en variable de entorno y número de pruebas para la demo | Proteger el número real y no molestar al negocio | Aprobado por el equipo | Commit `fbd6a6d` |
+| 2026-11-07 | El enlace usa `api.whatsapp.com/send` en vez de `wa.me` (se aparta del spec, que decía `wa.me`) | Defecto D-01: `wa.me` cambia los emojis por "�" | Aprobado por el equipo | Semana 4 |
+| 2026-11-18 | Agregar A13 / RF-16 / HU-09: ubicación opcional por GPS en pedidos express (spec actualizado) | Que el negocio encuentre la casa y calcule el envío; no cambia la regla de dirección obligatoria | Aprobado por el equipo y por el negocio | Commit `d4f9aac` |
 
 ## 10. Fuentes consultadas y decisiones técnicas iniciales
 
@@ -411,6 +400,6 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 | Biko.cr, mensualidad en vez de comisión | La República. https://www.larepublica.net/noticia/la-costarricense-bikocr-competira-con-uber-eats-glovo-y-rappi |
 | Carrito de WhatsApp Business | Meta, anuncio de carritos en WhatsApp (dic. 2020). https://about.fb.com/es/news/2020/12/facilitamos-la-experiencia-de-compra-en-whatsapp-con-la-implementacion-de-carritos/ |
 | Menús QR con pedidos por WhatsApp | Meniu. https://meniuapp.com/en · MENU TIGER. https://www.qrcode-tiger.com/es/menu-app |
-| Protección de datos personales | Ley N.° 8968, Costa Rica. [PENDIENTE: enlace a SCIJ o PRODHAB, verificado por el equipo] |
+| Protección de datos personales | Ley N.° 8968, Costa Rica. https://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=70975 |
 
-[PENDIENTE: fecha de consulta de cada fuente, confirmada por el equipo al abrirla.]
+El equipo abrió cada fuente y confirmó los datos el lunes 30 de noviembre de 2026.
