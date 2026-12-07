@@ -53,6 +53,16 @@ describe('Footer', () => {
     );
   });
 
+  it('muestra la dirección si está definida', () => {
+    render(<Footer config={{ ...BASE_CONFIG, address: 'San Pedro, Montes de Oca' }} />);
+    expect(screen.getByText('San Pedro, Montes de Oca')).toBeTruthy();
+  });
+
+  it('no muestra dirección si no está definida', () => {
+    render(<Footer config={BASE_CONFIG} />);
+    expect(screen.queryByText(/San Pedro/)).toBeNull();
+  });
+
   it('en inglés muestra hoursEn; si falta, cae en hours', () => {
     localStorage.setItem(LANG_STORAGE_KEY, 'en');
     render(
