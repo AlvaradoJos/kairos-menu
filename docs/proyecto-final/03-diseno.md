@@ -45,7 +45,7 @@ Pago: SINPE Móvil
 Costo de envío por confirmar
 ```
 
-**Lo que faltaba y se completó en esta semana:** RF-13 / HU-08, que el número de WhatsApp salga de una variable de entorno y no del código (sección 7 y ADR 6). El resto del flujo ya estaba hecho.
+**Lo que faltaba y se completó en esta semana:** RT-13 / HU-08, que el número de WhatsApp salga de una variable de entorno y no del código (sección 7 y ADR 6). El resto del flujo ya estaba hecho.
 
 ## 2. Flujo principal
 
@@ -281,7 +281,7 @@ classDiagram
 
 | Cambio | Archivos |
 |---|---|
-| El número de WhatsApp sale de `VITE_WHATSAPP_NUMBER` y no del código (RF-13, HU-08). Prueba escrita primero (TDD): 7 casos. | `src/features/whatsapp/number.ts`, `src/features/whatsapp/__tests__/number.test.ts`, `src/config.ts`, `src/vite-env.d.ts` |
+| El número de WhatsApp sale de `VITE_WHATSAPP_NUMBER` y no del código (RT-13, HU-08). Prueba escrita primero (TDD): 7 casos. | `src/features/whatsapp/number.ts`, `src/features/whatsapp/__tests__/number.test.ts`, `src/config.ts`, `src/vite-env.d.ts` |
 | El workflow pasa la variable del repo `WHATSAPP_NUMBER` al build de publicación. | `.github/workflows/deploy.yml` |
 | `.env.example` sin valores reales; `.gitignore` excluye `.env`, `.env.*`, `*.pem` y `*.key`. | `.env.example`, `.gitignore` |
 | README con instalación paso a paso, estructura de carpetas, convenciones de ramas, commits y revisión, y cómo agregar al profesor. | `README.md` |
@@ -319,8 +319,8 @@ Verificación después de los cambios: `npm test` 116 pruebas en 13 archivos, to
 
 | Fecha | Cambio | Estado |
 |---|---|---|
-| 2026-11-07 | Agregar RF-13 (número por variable de entorno y número de pruebas para la demo) | Implementado y aprobado por el equipo, según el control de cambios de `02-prefactibilidad.md` |
-| 2026-11-18 | Agregar A13 / RF-16 / HU-09 (ubicación opcional por GPS en express) | Implementado en `d4f9aac` con pruebas; aprobado por el equipo y por el negocio |
+| 2026-11-07 | Agregar RT-13 (número por variable de entorno y número de pruebas para la demo) | Implementado y aprobado por el equipo, según el control de cambios de `02-prefactibilidad.md` |
+| 2026-11-18 | Agregar A13 / RT-16 / HU-09 (ubicación opcional por GPS en express) | Implementado en `d4f9aac` con pruebas; aprobado por el equipo y por el negocio |
 | 2026-11-22 | Agregar A14: español e inglés (ADR 7). Ubicación con Waze, error de tiempo agotado y aviso sin HTTPS (ADR 8) | Implementado en la rama `semana-3` con pruebas; aprobado por Jose el 2026-11-22 |
 
 No hubo otros cambios de alcance respecto a `01-propuesta.md`.

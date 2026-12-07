@@ -178,51 +178,51 @@ Prioridad: **I** = imprescindible, **D** = deseable, **O** = opcional.
 
 | ID | Requisito | Prioridad | Alcance (01) | Estado |
 |---|---|---|---|---|
-| RF-01 | Mostrar el menú completo por categorías, leído de `menu.json`, con precios en formato ₡3.800. | I | A1 | Hecho |
-| RF-02 | Navegar entre categorías con una barra fija que marca la sección visible. | D | A2 | Hecho |
-| RF-03 | Elegir tamaño, proteína, adicionales, notas y cantidad de un platillo, con el precio calculado. | I | A3 | Hecho |
-| RF-04 | Agregar platillos sin opciones con un solo toque. | D | A3 | Hecho |
-| RF-05 | Calcular el total del carrito y combinar líneas iguales. | I | A4 | Hecho |
-| RF-06 | Guardar el carrito en el celular y descartar líneas inválidas al cargarlo. | D | A4 | Hecho |
-| RF-07 | Cambiar cantidades, quitar platillos y editar notas en "Tu pedido". | I | A5 | Hecho |
-| RF-08 | Validar el formulario: nombre, tipo, método de pago y dirección si es express. | I | A6 | Hecho |
-| RF-09 | Armar el mensaje del pedido y abrir WhatsApp con el texto listo. | I | A7 | Hecho |
-| RF-10 | Marcar precios y costos por confirmar en la tarjeta, la barra del carrito y el mensaje. | I | A8 | Hecho |
-| RF-11 | Preguntar "¿Ya enviaste tu pedido?" al volver, sin vaciar el carrito solo. | D | A9 | Hecho |
-| RF-12 | Desactivar el envío si no hay número de WhatsApp configurado. | I | A7 | Hecho |
-| RF-13 | Tomar el número de WhatsApp de una variable de entorno, para usar uno de pruebas en la demo. | I | A12 | Hecho (semana 3) |
-| RF-14 | Mostrar horario, dirección y redes en el pie de página cuando estén definidos. | O | — | Hecho (sin datos aún) |
-| RF-15 | Sumar el costo de envío al total cuando esté definido. | O | — | Hecho (sin dato aún) |
-| RF-16 | En pedidos express, permitir compartir la ubicación del GPS (opcional) y agregar un enlace de Google Maps al mensaje; si no hay permiso o GPS, avisar y dejar enviar igual. | D | A13 | Hecho (cambio de alcance 2026-11-18) |
+| RT-01 | Mostrar el menú completo por categorías, leído de `menu.json`, con precios en formato ₡3.800. | I | A1 | Hecho |
+| RT-02 | Navegar entre categorías con una barra fija que marca la sección visible. | D | A2 | Hecho |
+| RT-03 | Elegir tamaño, proteína, adicionales, notas y cantidad de un platillo, con el precio calculado. | I | A3 | Hecho |
+| RT-04 | Agregar platillos sin opciones con un solo toque. | D | A3 | Hecho |
+| RT-05 | Calcular el total del carrito y combinar líneas iguales. | I | A4 | Hecho |
+| RT-06 | Guardar el carrito en el celular y descartar líneas inválidas al cargarlo. | D | A4 | Hecho |
+| RT-07 | Cambiar cantidades, quitar platillos y editar notas en "Tu pedido". | I | A5 | Hecho |
+| RT-08 | Validar el formulario: nombre, tipo, método de pago y dirección si es express. | I | A6 | Hecho |
+| RT-09 | Armar el mensaje del pedido y abrir WhatsApp con el texto listo. | I | A7 | Hecho |
+| RT-10 | Marcar precios y costos por confirmar en la tarjeta, la barra del carrito y el mensaje. | I | A8 | Hecho |
+| RT-11 | Preguntar "¿Ya enviaste tu pedido?" al volver, sin vaciar el carrito solo. | D | A9 | Hecho |
+| RT-12 | Desactivar el envío si no hay número de WhatsApp configurado. | I | A7 | Hecho |
+| RT-13 | Tomar el número de WhatsApp de una variable de entorno, para usar uno de pruebas en la demo. | I | A12 | Hecho (semana 3) |
+| RT-14 | Mostrar horario, dirección y redes en el pie de página cuando estén definidos. | O | — | Hecho (sin datos aún) |
+| RT-15 | Sumar el costo de envío al total cuando esté definido. | O | — | Hecho (sin dato aún) |
+| RT-16 | En pedidos express, permitir compartir la ubicación del GPS (opcional) y agregar un enlace de Google Maps al mensaje; si no hay permiso o GPS, avisar y dejar enviar igual. | D | A13 | Hecho (cambio de alcance 2026-11-18) |
 
 **Requisitos no funcionales**
 
 | ID | Requisito | Prioridad |
 |---|---|---|
-| RNF-01 | Funciona en un celular de 360–390 px de ancho sin scroll horizontal. | I |
-| RNF-02 | Controles de 44 px o más, foco manejado en ventanas y textos con contraste legible. | I |
-| RNF-03 | Lighthouse móvil de 90 o más en rendimiento y accesibilidad. | D |
-| RNF-04 | Ningún precio fuera de `menu.json`; ningún dato del negocio inventado. | I |
-| RNF-05 | Sin recursos de terceros; CSP que solo permite el propio sitio. | D |
-| RNF-06 | No se publica si fallan pruebas, tipos o build. | I |
+| RNT-01 | Funciona en un celular de 360–390 px de ancho sin scroll horizontal. | I |
+| RNT-02 | Controles de 44 px o más, foco manejado en ventanas y textos con contraste legible. | I |
+| RNT-03 | Lighthouse móvil de 90 o más en rendimiento y accesibilidad. | D |
+| RNT-04 | Ningún precio fuera de `menu.json`; ningún dato del negocio inventado. | I |
+| RNT-05 | Sin recursos de terceros; CSP que solo permite el propio sitio. | D |
+| RNT-06 | No se publica si fallan pruebas, tipos o build. | I |
 
 ## 6. Historias de usuario
 
-**HU-01 · Ver el menú** (RF-01, RF-02)
+**HU-01 · Ver el menú** (RT-01, RT-02)
 Como cliente, quiero ver el menú ordenado por categorías en mi celular, para encontrar rápido lo que se me antoja.
 - Dado que abro el sitio, entonces veo las 11 categorías y los 51 platillos con nombre, descripción (si tiene) y precio con formato ₡3.800.
 - Dado un platillo con tamaños, entonces su precio dice "desde" el precio más bajo.
 - Dado que toco una categoría en la barra, entonces la página baja hasta esa sección y la categoría queda marcada.
 - Dado un platillo con `por_confirmar` en `menu.json`, entonces se muestra "Precio por confirmar".
 
-**HU-02 · Armar un platillo** (RF-03, RF-04)
+**HU-02 · Armar un platillo** (RT-03, RT-04)
 Como cliente, quiero elegir tamaño, proteína y adicionales, para que el pedido salga como lo quiero.
 - Dado un platillo con opciones, cuando toco **+**, entonces se abre una ventana con tamaño, proteína, adicionales, notas y cantidad.
 - Dado que elijo tamaño Grande y marco "Papas fritas", entonces el botón muestra (precio Grande + ₡1.200) × cantidad.
 - Dado un platillo sin opciones, cuando toco **+**, entonces se agrega directo con cantidad 1 y se anuncia "Agregado: <nombre>".
 - Dado un platillo con elección de proteína, entonces la primera opción viene marcada, así que el platillo nunca se agrega sin proteína, y la elegida aparece en el carrito y en el mensaje.
 
-**HU-03 · Revisar el carrito** (RF-05, RF-06, RF-07)
+**HU-03 · Revisar el carrito** (RT-05, RT-06, RT-07)
 Como cliente, quiero ver cuánto llevo y corregir mi pedido, para no equivocarme antes de enviarlo.
 - Dado que agrego un platillo, entonces aparece una barra con "N platillos · ₡total · Ver pedido".
 - Dado que agrego dos veces el mismo platillo con las mismas opciones, entonces queda una sola línea con cantidad 2.
@@ -230,7 +230,7 @@ Como cliente, quiero ver cuánto llevo y corregir mi pedido, para no equivocarme
 - Dado que cierro y vuelvo a abrir el sitio en el mismo celular, entonces el carrito sigue ahí.
 - Dado un carrito guardado con un platillo que ya no existe en el menú, entonces esa línea se descarta y las demás se conservan.
 
-**HU-04 · Enviar el pedido** (RF-08, RF-09, RF-12)
+**HU-04 · Enviar el pedido** (RT-08, RT-09, RT-12)
 Como cliente, quiero mandar el pedido ya escrito por WhatsApp, para no tener que redactarlo.
 - Dado que falta el nombre, el tipo o el método de pago, cuando toco "Enviar por WhatsApp", entonces veo un mensaje debajo de cada campo que falta y no se abre WhatsApp.
 - Dado que elijo express sin dirección, entonces veo "Falta la dirección".
@@ -238,31 +238,31 @@ Como cliente, quiero mandar el pedido ya escrito por WhatsApp, para no tener que
 - Dado que el total del mensaje se compara con el del carrito, entonces son iguales.
 - Dado que no hay número configurado, entonces el botón dice "Número pendiente" y está desactivado.
 
-**HU-05 · Saber qué falta confirmar** (RF-10, RF-15)
+**HU-05 · Saber qué falta confirmar** (RT-10, RT-15)
 Como negocio, quiero que el pedido diga qué precios están por confirmar, para no comprometerme con un precio que no he aprobado.
 - Dado un pedido express sin costo de envío configurado, entonces el mensaje termina con "Costo de envío por confirmar".
 - Dado un desayuno con nota (adicionales sin precio), entonces el mensaje dice que los adicionales están por confirmar.
 - Dado un platillo con precio por confirmar, entonces la barra del carrito muestra el total como aproximado y el mensaje lo avisa.
 - Dado un costo de envío configurado, entonces aparece una línea "Envío" y se suma al total.
 
-**HU-06 · No perder el pedido** (RF-11)
+**HU-06 · No perder el pedido** (RT-11)
 Como cliente, quiero decidir cuándo se vacía mi carrito, para no perderlo si WhatsApp no se abrió.
 - Dado que envié el pedido y vuelvo al sitio, entonces se me pregunta "¿Ya enviaste tu pedido?".
 - Cuando elijo "Sí, vaciar carrito", entonces el carrito queda vacío.
 - Cuando elijo "No, volver al pedido", entonces el carrito se conserva.
 
-**HU-07 · Cambiar un precio** (RNF-04, RNF-06)
+**HU-07 · Cambiar un precio** (RNT-04, RNT-06)
 Como equipo de desarrollo, quiero cambiar un precio en un solo archivo, para no dejar precios distintos en el sitio.
 - Dado que cambio un precio en `menu.json`, entonces el sitio muestra el nuevo precio sin tocar otro archivo.
 - Dado que dejo un platillo sin precio ni tamaños, o con un `id` repetido, entonces `npm test` falla y el workflow no publica.
 
-**HU-08 · Probar sin molestar al negocio** (RF-13)
+**HU-08 · Probar sin molestar al negocio** (RT-13)
 Como integrante del equipo, quiero que la demo use un número de WhatsApp de pruebas, para que los compañeros puedan pedir sin escribirle al negocio.
 - Dado que defino el número en una variable de entorno, entonces el sitio lo usa al armar el enlace de WhatsApp.
 - Dado que no defino la variable, entonces el botón dice "Número pendiente".
 - Dado el repo, entonces el número real del negocio no aparece en el código, en las pruebas, en los ejemplos ni en las capturas.
 
-**HU-09 · Mandar mi ubicación** (RF-16)
+**HU-09 · Mandar mi ubicación** (RT-16)
 Como cliente que pide express, quiero mandar mi ubicación del celular, para que el negocio encuentre la casa y calcule el envío.
 - Dado que elijo express, entonces veo el botón "Compartir mi ubicación"; si elijo recoger, no lo veo.
 - Dado que doy permiso y el GPS responde, entonces el mensaje trae una línea `Ubicación:` con un enlace de Google Maps, debajo de la dirección.
@@ -376,7 +376,7 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 | 2026-10-22 | GitHub Pages en vez de Netlify o Cloudflare Pages | Gratis y sin cuentas fuera de GitHub | Propuesta (ADR 4) | — |
 | 2026-11-07 | Número de WhatsApp en variable de entorno y número de pruebas para la demo | Proteger el número real y no molestar al negocio | Aprobado por el equipo | Commit `fbd6a6d` |
 | 2026-11-07 | El enlace usa `api.whatsapp.com/send` en vez de `wa.me` (se aparta del spec, que decía `wa.me`) | Defecto D-01: `wa.me` cambia los emojis por "�" | Aprobado por el equipo | Semana 4 |
-| 2026-11-18 | Agregar A13 / RF-16 / HU-09: ubicación opcional por GPS en pedidos express (spec actualizado) | Que el negocio encuentre la casa y calcule el envío; no cambia la regla de dirección obligatoria | Aprobado por el equipo y por el negocio | Commit `d4f9aac` |
+| 2026-11-18 | Agregar A13 / RT-16 / HU-09: ubicación opcional por GPS en pedidos express (spec actualizado) | Que el negocio encuentre la casa y calcule el envío; no cambia la regla de dirección obligatoria | Aprobado por el equipo y por el negocio | Commit `d4f9aac` |
 
 ## 10. Fuentes consultadas y decisiones técnicas iniciales
 
