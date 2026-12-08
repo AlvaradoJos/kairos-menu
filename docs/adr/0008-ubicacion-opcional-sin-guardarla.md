@@ -15,5 +15,5 @@ En los pedidos express el repartidor se guía por la dirección escrita y las se
 
 ## Consecuencias
 - El sitio no calcula el envío por distancia; Jose lo calcula al recibir el pedido. Hacerlo automático requiere saber cómo cobra el express (pendiente del negocio).
-- La precisión depende del celular. Se prueba con un GPS simulado en Vitest y en Chrome; [PENDIENTE: prueba en un celular real].
+- La precisión depende del celular. Se prueba con un GPS simulado en Vitest y en Chrome, y además ya se probó en un celular real.
 - Al quedarse solo en memoria, quien recarga la página tiene que compartir la ubicación otra vez. Es el precio de no guardar el dato.
