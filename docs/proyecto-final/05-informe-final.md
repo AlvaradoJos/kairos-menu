@@ -27,7 +27,7 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 
 ## Pruebas
 
-- **182 pruebas automáticas en 20 archivos** (actualizado el 2026-12-03), todas pasan: unitarias (precios, carrito, guardado, validación, totales, mensaje, número, ubicación), de integración (componentes con el menú real) y funcionales (el recorrido completo de un cliente sobre la app, con accesibilidad básica).
+- **184 pruebas automáticas en 20 archivos** (actualizado el 2026-12-07), todas pasan: unitarias (precios, carrito, guardado, validación, totales, mensaje, número, ubicación), de integración (componentes con el menú real) y funcionales (el recorrido completo de un cliente sobre la app, con accesibilidad básica).
 - `npm run typecheck` y `npm run build` sin errores; `npm audit`: 0 vulnerabilidades.
 - **Matriz requisito → prueba:** todo requisito imprescindible tiene al menos una prueba que pasa (`04-pruebas.md` §2).
 - **Calidad de las pruebas:** de 14 mutaciones a propósito del código, 13 las detecta alguna prueba; la otra es equivalente (no cambia el comportamiento).

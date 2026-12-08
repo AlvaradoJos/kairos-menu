@@ -84,7 +84,7 @@ y abrir en el celular la dirección "Network" que muestra la terminal. Compartir
 ## 6. Correr las pruebas y las revisiones
 
 ```bash
-npm test           # 182 pruebas con Vitest
+npm test           # 184 pruebas con Vitest
 npm run typecheck  # chequeo de tipos de TypeScript
 npm run build      # genera el sitio publicable en dist/
 ```
@@ -93,7 +93,7 @@ Resultado esperado de `npm test`:
 
 ```
  Test Files  20 passed (20)
-      Tests  182 passed (182)
+      Tests  184 passed (184)
 ```
 
 Para ver el detalle de cada prueba: `npx vitest run --reporter=verbose`.
@@ -120,7 +120,7 @@ Recorrido completo del sitio, con las capturas de `docs/proyecto-final/capturas/
 7. Envío por WhatsApp. Al tocar "Enviar por WhatsApp" se abre WhatsApp con el mensaje ya armado: platillos, opciones, total y los datos del pedido.
 8. "¿Ya enviaste tu pedido?" (captura 08). Al volver al sitio, se pregunta esto antes de vaciar el carrito, porque el sitio no tiene forma de saber si el mensaje se mandó de verdad.
 9. Cambio de idioma. El botón ES/EN de arriba cambia toda la interfaz y el menú. El mensaje que llega al negocio siempre se arma en español, para que el negocio no tenga que leer en otro idioma.
-10. Pie de página. Al final del sitio el cliente ve el horario de atención, las redes sociales del negocio y el enlace "Ver en Google Maps" (en inglés, "View on Google Maps").
+10. Pie de página. Al final del sitio el cliente ve el horario de atención, la dirección del local, las redes sociales del negocio y el enlace "Ver en Google Maps" (en inglés, "View on Google Maps").
 
 ## 9. Uso para el negocio
 
