@@ -803,12 +803,7 @@
   ],
   "pendiente_confirmar_con_el_negocio": [
     "La Rascacielos (triple carne, tocineta y queso) aparece en ₡3800, igual que las de una sola torta. ¿Es correcto?",
-    "Qué adicionales hay en desayunos y cuánto cuestan (\"desde 500 colones\").",
-    "Tortillas con queso, Empanadas, Papas Fritas y Pollo Frito no tienen descripción. ¿De qué son las empanadas?",
-    "Strips de Pollo \"con acompañamiento\": ¿cuál acompañamiento?",
-    "Proteínas disponibles en el casado y si la bebida es fija.",
-    "Ortografía del menú impreso (Chesse, Burguer, mozarella, \"Tortillas frita\", Food's): ¿la corregimos en las versiones nuevas?",
-    "Tejano BBQ lleva \"papas tostadas\": ¿son papas fritas tostadas o papitas de paquete? Hasta saberlo, en inglés se muestra la descripción en español."
+    "Las papas fritas grandes cuestan ₡2.700 contra ₡1.000 las regulares; el salto es mayor que en las demás papas. ¿Es correcto?"
   ],
   "notas_estructura": [
     "id: estable, lo usa el carrito guardado; no cambiarlo.",
