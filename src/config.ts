@@ -26,6 +26,7 @@ export const config: BusinessConfig = {
   deliveryFee: undefined, // sin definir: el mensaje dice "Costo de envío por confirmar"
   hours: 'Lunes a viernes 7:30 a. m. – 7:30 p. m. · Sábados 7:30 a. m. – 7:00 p. m. · Domingos cerrado',
   hoursEn: 'Monday to Friday 7:30 a.m. – 7:30 p.m. · Saturdays 7:30 a.m. – 7:00 p.m. · Closed Sundays',
+  address: 'San Pedro, Montes de Oca, 300 m este de la iglesia de Lourdes, contiguo al Pali de Lourdes, San José, Costa Rica',
   mapsUrl: 'https://maps.app.goo.gl/nVLWkCddPcpEDRRk9',
   socials: [
     { label: 'Instagram', url: 'https://www.instagram.com/kairosfoodtrucks' },
