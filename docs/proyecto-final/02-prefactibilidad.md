@@ -409,7 +409,7 @@ Marco legal de referencia: Ley N.° 8968 de Protección de la Persona frente al 
 
 | Semana | Entrega | Tareas | Responsable (rol) | Integrante |
 |---|---|---|---|---|
-| 1 | Lunes 9 nov 2026 | T1, T2 | Coordinación / todos | [PENDIENTE] |
+| 1 | Lunes 9 nov 2026 | T1, T2 | Coordinación / todos | Todo el equipo |
 | 2 | Lunes 16 de noviembre de 2026 | T1, T3, T4, T12 | Documentación / todos | Todo el equipo |
 | 3 | Lunes 23 de noviembre de 2026 | T5, T6, T7, T8, T12 | Repositorio, Programación, Interfaz | Todo el equipo |
 | 4 | Lunes 7 de diciembre de 2026 | T9, T10, T11, T12 | Calidad, Programación, todos | Todo el equipo |
