@@ -10,12 +10,13 @@ Este repo es el menú digital de Kairos Foods; aquí va el contexto del negocio.
 - Ventas cruzadas que ya usa: papas o aros por ₡1.200 adicionales, nachos al doble por ₡2.000, adicionales de desayuno desde ₡500.
 
 ## Lo que todavía no sabemos (pregúntale a Jose, no lo supongas)
-Ubicación y zona de reparto · horario · cómo recibe pedidos hoy (WhatsApp, llamadas, apps de delivery) · métodos de pago (SINPE Móvil, tarjeta, efectivo) · redes sociales y número de WhatsApp · si tiene fotos reales de los platos · qué platos se venden más.
+Cómo recibe pedidos hoy (WhatsApp, llamadas, apps de delivery) · métodos de pago (SINPE Móvil, tarjeta, efectivo) · costo de envío fijo (hoy se acuerda por WhatsApp) · si tiene fotos reales de los platos · qué platos se venden más · precios y descripciones de los adicionales de desayuno.
+
+Ya resueltos: ubicación, horario, redes sociales y el precio de La Rascacielos y de las papas fritas grandes (ver `src/config.ts` y `menu.json`).
 
 ## Menú
 - La fuente de verdad es `menu.json` (transcrito del menú impreso, con su ortografía original). Nunca inventes platos, precios ni ingredientes.
 - Si un precio o dato cambia, se cambia en `menu.json` y todo lo demás lo lee de ahí. No copies precios a mano en otros archivos.
-- La lista `pendiente_confirmar_con_el_negocio` de `menu.json` tiene las dudas abiertas (por ejemplo, el precio de La Rascacielos). No muestres esos datos como definitivos hasta que Jose confirme.
 - Precios en colones con punto de miles: ₡3.800.
 
 ## Marca
