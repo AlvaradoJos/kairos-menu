@@ -19,7 +19,7 @@ Un menú digital para el celular de **Kairos Foods**, una soda costarricense que
 | Número de pruebas por variable de entorno (A12) | Sí | Hecho |
 | Ubicación opcional por GPS en express (A13) | Cambio de alcance | Hecho; aprobado por el equipo y por el negocio |
 
-Los requisitos del informe de investigación son los oficiales (13 funcionales y 5 no funcionales); los RT y RNT son el detalle técnico de cómo el repo los implementa. Los 18 requisitos técnicos (RT-01 a RT-18) y los 6 no funcionales técnicos (RNT-01 a RNT-06) están implementados; 16 de los RT y los 6 RNT tienen prueba automática verificada en `04-pruebas.md` §2, y RT-17 y RT-18 se verificaron en sus archivos de prueba. La equivalencia completa entre los requisitos del informe y los técnicos está en `02-prefactibilidad.md` §5. RT-14 (horario, dirección y redes en el pie) ya muestra el horario, el enlace a Maps y las redes; falta la dirección escrita. RT-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
+Los requisitos del informe de investigación son los oficiales (13 funcionales y 5 no funcionales); los RT y RNT son el detalle técnico de cómo el repo los implementa. Los 18 requisitos técnicos (RT-01 a RT-18) y los 6 no funcionales técnicos (RNT-01 a RNT-06) están implementados; 16 de los RT y los 6 RNT tienen prueba automática verificada en `04-pruebas.md` §2, y RT-17 y RT-18 se verificaron en sus archivos de prueba. La equivalencia completa entre los requisitos del informe y los técnicos está en `02-prefactibilidad.md` §5. RT-14 (horario, dirección y redes en el pie) ya muestra el horario, la dirección, el enlace a Maps y las redes. RT-15 (costo de envío) sigue esperando el dato del negocio. Queda afuera, por decisión, todo lo que exige un servidor: pagos en línea, cuentas, panel de administración, historial y seguimiento de pedidos (`01-propuesta.md` §4.2).
 
 ## Arquitectura
 
@@ -31,7 +31,7 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 - `npm run typecheck` y `npm run build` sin errores; `npm audit`: 0 vulnerabilidades.
 - **Matriz requisito → prueba:** todo requisito imprescindible tiene al menos una prueba que pasa (`04-pruebas.md` §2).
 - **Calidad de las pruebas:** de 14 mutaciones a propósito del código, 13 las detecta alguna prueba; la otra es equivalente (no cambia el comportamiento).
-- **Prueba de sistema:** el build de producción en Chrome a 390 × 844 px, sin scroll horizontal ni errores de consola. Lighthouse móvil (2026-10-22): 96 / 100 / 100 / 100.
+- **Prueba de sistema:** el build de producción en Chrome a 390 × 844 px, sin scroll horizontal ni errores de consola. Lighthouse móvil (2026-12-07): 100 / 100 / 100 / 100. El sitio publicado también se probó completo desde un celular real.
 
 ## Defectos
 
@@ -47,8 +47,8 @@ Sitio estático con **Vite + React + TypeScript**. El menú vive en un solo arch
 
 - El costo de envío no se calcula: el mensaje dice "por confirmar" y el negocio lo da por WhatsApp, ahora con la ubicación del cliente si la comparte.
 - No hay fotos de los platillos: el negocio no las ha enviado y no se usan fotos de stock.
-- Faltan datos del negocio: dirección escrita, precio de La Rascacielos y la lista de adicionales de desayuno.
-- GitHub Pages gratis exige repositorio público; hoy es privado (ADR 4).
+- Faltan datos del negocio: el precio de La Rascacielos y de las papas fritas grandes, y la lista de adicionales de desayuno (`menu.json` → `pendiente_confirmar_con_el_negocio`).
+- El repo se hizo público para que GitHub Pages lo pudiera publicar gratis (ADR 4); el número real del negocio quedó en dos commits viejos del historial (D-02).
 - El sitio no sabe si el pedido se envió de verdad: WhatsApp es de un tercero, por eso pregunta "¿Ya enviaste tu pedido?".
 
 ## Integrantes y contribuciones

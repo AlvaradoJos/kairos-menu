@@ -6,7 +6,7 @@ Página web donde los clientes de Kairos Foods ven el menú desde el celular, ar
 
 Contexto del negocio: `CLAUDE.md`. Reglas para quien programe: `AGENTS.md`.
 
-## Qué hace (Semana 3)
+## Qué hace
 
 - Menú y carrito: las 11 secciones y 51 platillos de `menu.json`; tamaños, opción (carne o pollo…), adicionales, notas y cantidades. El carrito se guarda en el celular y sobrevive a recargar la página.
 - Pedido por WhatsApp: el formulario valida los datos y abre `api.whatsapp.com/send` con el mensaje completo, sin emojis y siempre en español.
@@ -51,7 +51,7 @@ Ningún texto visible está escrito en un componente: todos salen de `src/i18n/`
 - Necesita HTTPS (o `localhost` en desarrollo): los navegadores solo dan la ubicación en sitios seguros. GitHub Pages ya es HTTPS. Si abrís el sitio desde otro celular con `npm run dev -- --host` (`http://192.168…`), la ubicación va a avisar que la página no es segura: es lo esperado.
 - La ubicación vive solo en el formulario y en el mensaje. No se guarda en `localStorage` ni se manda a ningún otro lado.
 
-## Demo paso a paso (Semana 3)
+## Demo paso a paso
 
 Con `npm run dev` y un número de pruebas en `.env` (nunca el real). Abrir http://localhost:5173 con la vista de celular del navegador (F12 → ícono de celular, 375 px).
 
@@ -84,9 +84,14 @@ Costo de envío, horario, dirección y redes van en `src/config.ts`. El número 
 export const config: BusinessConfig = {
   whatsappNumber: parseWhatsappNumber(import.meta.env.VITE_WHATSAPP_NUMBER),
   deliveryFee: undefined, // sin definir: el mensaje dice "Costo de envío por confirmar"
-  hours: undefined,
-  address: undefined,
-  socials: [],
+  hours: 'Lunes a viernes 7:30 a. m. – 7:30 p. m. · Sábados 7:30 a. m. – 7:00 p. m. · Domingos cerrado',
+  hoursEn: 'Monday to Friday 7:30 a.m. – 7:30 p.m. · Saturdays 7:30 a.m. – 7:00 p.m. · Closed Sundays',
+  address: 'San Pedro, Montes de Oca, 300 m este de la iglesia de Lourdes, contiguo al Pali de Lourdes, San José, Costa Rica',
+  mapsUrl: 'https://maps.app.goo.gl/nVLWkCddPcpEDRRk9',
+  socials: [
+    { label: 'Instagram', url: 'https://www.instagram.com/kairosfoodtrucks' },
+    { label: 'Facebook', url: 'https://www.facebook.com/share/1R4j4jCrHy/' },
+  ],
 };
 ```
 
@@ -197,26 +202,21 @@ Configuración sugerida en GitHub: *Settings → Branches → Add branch ruleset
 
 ### Agregar al profesor al repositorio
 
-El repo `kairos-menu` es privado. Para darle acceso al profesor:
+El repo `kairos-menu` ya es público (se hizo público para poder publicar el sitio en GitHub Pages; ver "Publicar" abajo), así que el profesor puede entrar y leer todo sin que lo agreguen. Si además queremos que comente o apruebe pull requests:
 
 1. *Settings → Collaborators → Add people*.
 2. Escribir su correo institucional: erick.chaves2@ulatina.net. Si ese correo no tiene cuenta de GitHub, le llega una invitación para crearla.
-3. Rol: Read (puede ver código, issues y pull requests sin cambiar nada).
+3. Rol: Read (puede ver código, issues y pull requests sin cambiar nada) o Triage/Write si va a comentar directamente en el código.
 4. El profesor acepta la invitación desde el correo o desde https://github.com/notifications.
-
-Agregar al profesor no publica nada ni hace público el repo.
 
 ## Publicar
 
-El sitio se publica en GitHub Pages con GitHub Actions (`.github/workflows/deploy.yml`, basado en la [guía oficial de Vite](https://vite.dev/guide/static-deploy#github-pages)).
+El sitio ya está publicado en GitHub Pages con GitHub Actions (`.github/workflows/deploy.yml`, basado en la [guía oficial de Vite](https://vite.dev/guide/static-deploy#github-pages)): https://alvaradojos.github.io/kairos-menu/
 
 - Cada push o pull request corre pruebas, chequeo de tipos y build. Si algo falla, no se publica.
-- Cada push a `main` que pasa la revisión publica el sitio, solo si la variable del repo `PUBLICAR` vale `true`. Mientras no exista, nada se publica.
-- Para activar la publicación la primera vez:
-  1. *Settings → Pages → Build and deployment → Source: GitHub Actions*.
-  2. *Settings → Secrets and variables → Actions → Variables → New repository variable*: `PUBLICAR` = `true` y `WHATSAPP_NUMBER` = el número que recibe los pedidos (de pruebas para la demo del curso).
-  3. *Actions → Revisar y publicar en GitHub Pages → Run workflow* (o hacer un push a `main`).
-- El repo es privado. En una cuenta gratis, GitHub Pages solo funciona con repos públicos, así que para publicar hay que hacerlo público, tener un plan pago o usar otro hosting (ADR 4).
+- Cada push a `main` que pasa la revisión publica el sitio, solo si la variable del repo `PUBLICAR` vale `true` (ya está configurada).
+- Variables del repo ya definidas (*Settings → Secrets and variables → Actions → Variables*): `PUBLICAR` = `true` y `WHATSAPP_NUMBER` = el número que recibe los pedidos (de pruebas para la demo del curso).
+- El repo se hizo público para que GitHub Pages lo pueda publicar gratis (una cuenta gratis no publica repos privados). El número real del negocio no está en el código ni en las pruebas (sale de la variable `WHATSAPP_NUMBER`); dos commits viejos del historial sí lo tienen, es un defecto conocido y aceptado (D-02 en `docs/proyecto-final/05-informe-final.md`).
 - Dominio propio: *Settings → Pages → Custom domain*. La ruta base se ajusta sola.
 
 Lista de lanzamiento y cómo volver atrás: `docs/lanzamiento.md`.
