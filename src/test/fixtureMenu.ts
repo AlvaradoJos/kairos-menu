@@ -40,4 +40,22 @@ export const FIXTURE_MENU: MenuSection[] = [
       },
     ],
   },
+  {
+    id: 'postres',
+    title: 'Postres',
+    items: [
+      {
+        id: 'postre-prueba-1',
+        name: 'Postre de prueba 1',
+        price: 1500,
+        pending: 'Platillo de mentira, solo para las pruebas automáticas.',
+      },
+      {
+        id: 'postre-prueba-2',
+        name: 'Postre de prueba 2',
+        price: 3800,
+        pending: 'Platillo de mentira, solo para las pruebas automáticas.',
+      },
+    ],
+  },
 ];
