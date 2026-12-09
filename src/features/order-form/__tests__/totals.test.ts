@@ -47,14 +47,15 @@ describe('orderWarnings', () => {
 });
 
 describe('orderWarnings con precios por confirmar', () => {
-  it('avisa qué platillos tienen el precio por confirmar', async () => {
-    const { MENU } = await import('../../../data/menu');
+  it('avisa qué platillos tienen el precio por confirmar', () => {
     const conPendiente: CartLine[] = [
-      { itemId: 'la-rascacielos', extraIds: [], quantity: 1 },
-      { itemId: 'papas-fritas', sizeId: 'grande', extraIds: [], quantity: 1 },
-      { itemId: 'quesoburguesa', extraIds: [], quantity: 1 },
+      { itemId: 'postre-prueba-1', extraIds: [], quantity: 1 },
+      { itemId: 'postre-prueba-2', extraIds: [], quantity: 1 },
+      { itemId: 'tipico', extraIds: [], quantity: 1 },
     ];
-    expect(orderWarnings(MENU, conPendiente, recoger, undefined)).toEqual([{ kind: 'pendingPrice', names: ['La Rascacielos', 'Papas Fritas'] }]);
+    expect(orderWarnings(FIXTURE_MENU, conPendiente, recoger, undefined)).toEqual([
+      { kind: 'pendingPrice', names: ['Postre de prueba 1', 'Postre de prueba 2'] },
+    ]);
   });
 });
 

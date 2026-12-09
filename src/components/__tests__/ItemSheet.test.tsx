@@ -3,6 +3,7 @@ import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MENU } from '../../data/menu';
+import { FIXTURE_MENU } from '../../test/fixtureMenu';
 import type { MenuItem } from '../../features/menu/types';
 import { ItemSheet } from '../ItemSheet';
 
@@ -93,7 +94,8 @@ describe('ItemSheet', () => {
   });
 
   it('avisa cuando el precio está por confirmar', () => {
-    render(<ItemSheet menu={MENU} item={item('la-rascacielos')} onAdd={() => {}} onClose={() => {}} />);
+    const pendiente = FIXTURE_MENU.flatMap((s) => s.items).find((i) => i.id === 'postre-prueba-1')!;
+    render(<ItemSheet menu={FIXTURE_MENU} item={pendiente} onAdd={() => {}} onClose={() => {}} />);
     expect(screen.getByText('Precio por confirmar con el restaurante')).toBeTruthy();
   });
 });

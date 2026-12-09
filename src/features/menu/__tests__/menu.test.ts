@@ -100,8 +100,8 @@ describe('MENU', () => {
     }
   });
 
-  it('marca como por confirmar los precios que Jose no ha confirmado', () => {
-    expect(allItems.filter((i) => i.pending).map((i) => i.id)).toEqual(['papas-fritas', 'la-rascacielos']);
+  it('ya no deja ningún precio real por confirmar: todos están confirmados con el negocio', () => {
+    expect(allItems.filter((i) => i.pending).map((i) => i.id)).toEqual([]);
   });
 
   it('arma las notas de sección con el precio del adicional, ya formateado', () => {
