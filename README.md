@@ -4,7 +4,7 @@ Página web donde los clientes de Kairos Foods ven el menú desde el celular, ar
 
 > Precios tomados de menu.json el 2026-11-22; si cambian, menu.json manda.
 
-Contexto del negocio: `CLAUDE.md`. Reglas para quien programe: `AGENTS.md`.
+Contexto del negocio: `docs/contexto-del-negocio.md`. Reglas para quien programe: `docs/guia-de-contribucion.md`.
 
 ## Qué hace
 

@@ -2,7 +2,7 @@
 
 KAIROS (**Kairos Foods**, "Kairos Food's" en el menú impreso) es una soda costarricense que también vende street food. No tiene relación con REPORA.
 
-Este repo es la página web del menú digital: los clientes ven el menú, arman su pedido y lo envían por WhatsApp. El contexto del cliente está en `CLAUDE.md`.
+Este repo es la página web del menú digital: los clientes ven el menú, arman su pedido y lo envían por WhatsApp. El contexto del cliente está en `docs/contexto-del-negocio.md`.
 
 ## Comandos
 
@@ -36,7 +36,7 @@ Antes de cerrar una tarea: `npm test`, `npm run typecheck` y `npm run build`.
 
 ## Pendiente del dueño
 
-- La lista `pendiente_confirmar_con_el_negocio` de `menu.json` (precio de La Rascacielos, ortografía, adicionales de desayuno, etc.).
-- Los datos de `src/config.ts`.
+- Precios y descripciones de los adicionales de desayuno (`menu.json`).
+- Costo de envío fijo, si algún día lo quiere definir (hoy se acuerda por WhatsApp, a propósito).
+- Fotos reales de los platillos.
 - El mensaje de WhatsApp va sin emojis. Se veían como "�" por el atajo `wa.me`; el sitio ahora abre `api.whatsapp.com/send` (ADR 0001, defecto D-01). Reponerlos solo después de probar en un celular real que llegan bien.
-- Dónde publicar y, si se quiere, un dominio propio.

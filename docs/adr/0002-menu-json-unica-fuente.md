@@ -3,7 +3,7 @@
 Fecha: 2026-10-22 · Estado: aceptada (reemplaza el `src/data/menu.ts` escrito a mano que proponía el plan)
 
 ## Contexto
-El plan original copiaba el menú en `src/data/menu.ts`. Las reglas del cliente (`CLAUDE.md`) piden que los precios vivan en `menu.json` y no se copien a mano en ningún otro archivo.
+El plan original copiaba el menú en `src/data/menu.ts`. Las reglas del cliente (`docs/contexto-del-negocio.md`) piden que los precios vivan en `menu.json` y no se copien a mano en ningún otro archivo.
 
 ## Decisión
 `menu.json` tiene todo: nombres, descripciones y precios con la ortografía del menú impreso, más la estructura que el sitio necesita (`id`, `elegir`, `adicionales`, `adicionales_sin_precio`, `por_confirmar`). `src/data/menu.ts` solo lo lee y lo convierte a los tipos del sitio. Una prueba compara nombres y precios del sitio contra `menu.json`.
