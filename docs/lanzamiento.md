@@ -24,8 +24,8 @@ Para que los compañeros y el profesor puedan pedir sin escribirle al negocio. L
 ## Conviene antes de publicar
 
 - [x] Horario, dirección y redes en `src/config.ts`.
-- [ ] Costo de envío en `src/config.ts` (sigue esperando el dato del negocio).
-- [ ] Respuestas a `pendiente_confirmar_con_el_negocio` en `menu.json` (precio de La Rascacielos, precio de las papas fritas grandes, adicionales de desayuno).
+- [x] Costo de envío: no se fija en `src/config.ts` por decisión del negocio, no por falta de dato. El cliente y el negocio lo acuerdan por WhatsApp al confirmar el pedido (el sitio no interviene en eso).
+- [ ] Adicionales de desayuno en `menu.json` (el precio de La Rascacielos y de las papas fritas grandes ya quedaron confirmados).
 
 ## Ya verificado (2026-12-07)
 
